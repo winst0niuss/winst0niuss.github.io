@@ -99,6 +99,7 @@
   .app:nth-child(55) { order:51; }
   .app:nth-child(56) { order:52; }
   .app:nth-child(57) { order:53; }
+  .app:nth-child(58) { order:54; }
 }
 .app-copy { flex:1; display:flex; flex-direction:column; align-items:flex-start; padding:0 6px; }
 .app-top { display:flex; flex-wrap:wrap; align-items:center; gap:12px; width:100%; margin-bottom:12px; }
