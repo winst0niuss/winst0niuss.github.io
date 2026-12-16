@@ -1,4 +1,4 @@
-// Страницы платформ: поиск и фильтр цены (если есть панель), подсветка карточки вслед за курсором
+// Страницы платформ: поиск и фильтр цены (если есть панель)
 const cards = [...document.querySelectorAll(".app")];
 const search = document.getElementById("search");
 
@@ -39,11 +39,3 @@ if (search) {
   });
   apply();
 }
-
-cards.forEach((card) => {
-  card.addEventListener("pointermove", (event) => {
-    const box = card.getBoundingClientRect();
-    card.style.setProperty("--x", `${event.clientX - box.left}px`);
-    card.style.setProperty("--y", `${event.clientY - box.top}px`);
-  });
-});
