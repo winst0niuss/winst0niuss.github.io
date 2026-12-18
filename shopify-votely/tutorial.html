@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votely tutorial: add a product poll to your Shopify store</title>
+<meta name="description" content="Step-by-step tutorial for Votely: Polls &amp; Waitlist on Shopify. Create a poll, add it to your theme, collect a launch waitlist and see results.">
+<link rel="canonical" href="https://winst0niuss.github.io/shopify-votely/tutorial">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="help.css">
+</head>
+<body>
+  <main>
+    <div class="top"><img src="img/icon.png" alt="" width="40" height="40"><b>Votely: Polls &amp; Waitlist</b></div>
+    <ul class="tabs" aria-label="Votely help">
+      <li><a href="tutorial" aria-current="page">Tutorial</a></li>
+      <li><a href="docs">Documentation</a></li>
+      <li><a href="faq">FAQ</a></li>
+      <li><a href="changelog">Changelog</a></li>
+    </ul>
+
+    <h1>Tutorial</h1>
+    <p class="lead">Put your first product poll on your store in about five minutes. No code needed.</p>
+    <p>
+      <a class="cta" href="https://apps.shopify.com/product-vote">Install Votely</a>
+    </p>
+
+    <h2>1. Install the app</h2>
+    <p>Install Votely from the <a href="https://apps.shopify.com/product-vote">Shopify App Store</a>. The app opens in your Shopify admin right away on the Free plan. You can upgrade to Pro at any time with the <span class="ui">Plans</span> button.</p>
+
+    <h2>2. Create your first poll</h2>
+    <p>When you have no polls yet, Votely shows <span class="ui">Set up your first poll</span>. It takes four short steps:</p>
+    <ol>
+      <li><b>Choose a template</b>, for example “What should we launch next?” or a quiz like “From what order total is shipping free?”, and click <span class="ui">Next</span>. Prefer a blank form? Click <span class="ui">Skip and set up manually</span>.</li>
+      <li><b>Edit the question and answers</b> to match your store. Use <span class="ui">Add option</span> for more answers. For a quiz, pick the <span class="ui">Correct answer</span>.</li>
+      <li><b>Click <span class="ui">Publish poll</span>.</b> The poll goes live as Active, and customers who vote can join the waitlist with their email.</li>
+      <li><b>Add it to your store</b> — see the next step.</li>
+    </ol>
+    <p>You can change every setting later on the poll page.</p>
+
+    <h2>3. Add the poll to your theme</h2>
+    <ol>
+      <li>Click <span class="ui">Add to home page</span> (or <span class="ui">Open theme editor</span> on the poll page). The theme editor opens with the <span class="ui">Votely poll</span> block already added.</li>
+      <li>Move the block where you want it and click <span class="ui">Save</span> in the theme editor.</li>
+      <li>Come back to Votely and click <span class="ui">Check again</span>. The Status card says “A Votely block is on your live theme.”</li>
+    </ol>
+    <p>With the <span class="ui">Poll ID</span> field left empty, the block shows your oldest active poll, so you don't have to copy anything for your first poll.</p>
+    <figure>
+      <img src="img/1-storefront.jpg" alt="A Votely poll on a store page: customers vote for the next snowboard" width="1200" height="675" loading="lazy">
+      <figcaption>The Votely poll block on a store page.</figcaption>
+    </figure>
+
+    <h3>Show the poll on another page or show a specific poll</h3>
+    <ol>
+      <li>In the theme editor, open the page you want (a product, collection or any page).</li>
+      <li>Choose <span class="ui">Add block</span> → <span class="ui">Apps</span> → <span class="ui">Votely poll</span>.</li>
+      <li>To show a specific poll, click <span class="ui">Copy ID</span> on the poll page in Votely and paste it into the block's <span class="ui">Poll ID</span> field. Click <span class="ui">Save</span>.</li>
+    </ol>
+
+    <h3>Your theme doesn't support app blocks?</h3>
+    <p>Older themes built only from <code>.liquid</code> templates can't take app blocks. Use the app embed instead:</p>
+    <ol>
+      <li>On the Votely home page, click <span class="ui">Turn on app embed</span>. The theme editor opens on <span class="ui">App embeds</span> with <span class="ui">Poll for any theme</span>.</li>
+      <li>Choose the pages where the poll shows at the end of the page: <span class="ui">Home page</span>, <span class="ui">Product pages</span>, <span class="ui">Collection pages</span> or <span class="ui">Other pages</span>.</li>
+      <li>Click <span class="ui">Save</span>. Make sure you do this in your <b>published</b> theme, otherwise the poll doesn't appear.</li>
+    </ol>
+    <p>To place the poll exactly, click <span class="ui">Copy placement code</span> and paste <code>&lt;div class="votely-poll-here"&gt;&lt;/div&gt;</code> into a page or product description (use the <span class="ui">Show HTML</span> button of the text editor).</p>
+
+    <h2>4. Collect a launch waitlist</h2>
+    <p>After voting, customers see <span class="ui">Get notified when it launches</span> and can leave their contacts. On the poll page, under <span class="ui">Contacts</span>, set each field — <span class="ui">Name</span>, <span class="ui">Email</span>, <span class="ui">Phone</span> and <span class="ui">Your own field</span> — to Off, Optional or Required. Your own field asks a question of your choice, for example “Which size do you need?”.</p>
+    <figure>
+      <img src="img/2-results-waitlist.jpg" alt="Live results after voting and the waitlist form under the poll" width="1200" height="675" loading="lazy">
+      <figcaption>Customers see live results and can join the waitlist.</figcaption>
+    </figure>
+
+    <h2>5. See results and export the waitlist</h2>
+    <p>Open a poll in Votely to see <span class="ui">Results</span> (votes and share per option) and the <span class="ui">Waitlist</span> with each contact and the option they chose. On Pro, click <span class="ui">Export CSV</span> to download the waitlist for your email tool.</p>
+    <figure>
+      <img src="img/5-admin-results.jpg" alt="Votely admin: results table and waitlist with Export CSV" width="1200" height="675" loading="lazy">
+      <figcaption>Results and the waitlist in the Votely admin.</figcaption>
+    </figure>
+
+    <h2>Recipes</h2>
+    <h3>Let customers vote on new designs (voting board)</h3>
+    <ol>
+      <li>Create a poll with one option per design. Use the <span class="ui">Text + image</span> option type and <span class="ui">Upload image</span>.</li>
+      <li>Set <span class="ui">Votes per customer</span> to <span class="ui">No limit — one vote per option</span>.</li>
+      <li>Click <span class="ui">Add voting board</span> on the poll page. Each design gets its own <span class="ui">Vote</span> button and waitlist. Add a <span class="ui">Vote goal</span> in the block settings to show progress like 32 / 50.</li>
+    </ol>
+    <h3>Run a quiz with a discount code</h3>
+    <ol>
+      <li>Create a discount code in Shopify admin → <span class="ui">Discounts</span>.</li>
+      <li>In Votely, set <span class="ui">Type</span> to <span class="ui">Quiz — one correct answer</span>, mark the <span class="ui">Correct</span> option and paste the code into <span class="ui">Discount code for correct answers</span>.</li>
+      <li>In the theme editor, set the block's <span class="ui">Poll type</span> to <span class="ui">Quiz</span> to edit the quiz texts and confetti.</li>
+    </ol>
+    <figure>
+      <img src="img/3-quiz.jpg" alt="A quiz on the store: the correct answer is shown with a discount code" width="1200" height="675" loading="lazy">
+      <figcaption>Right answers get your discount code.</figcaption>
+    </figure>
+    <h3>Schedule a poll</h3>
+    <p>Set a <span class="ui">Start date</span> and an <span class="ui">End date</span>. Before the start, customers see a countdown. Voting closes automatically at the end of the end date (store time zone).</p>
+
+    <h2>Need help?</h2>
+    <p>Read the <a href="docs">documentation</a> and the <a href="faq">FAQ</a>, or email <a href="mailto:chumachenko.vadym@gmail.com">chumachenko.vadym@gmail.com</a>. We set up your first poll for free if you get stuck.</p>
+
+    <footer>Votely: Polls &amp; Waitlist · <a href="https://apps.shopify.com/product-vote">Shopify App Store</a> · <a href="https://votely.votely.workers.dev/privacy">Privacy policy</a></footer>
+  </main>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "76807075799a4c879defb6611f18b595"}'></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votely FAQ: product polls and waitlist for Shopify</title>
+<meta name="description" content="Answers to common questions about Votely: why the poll doesn't show, themes without app blocks, one vote per customer, languages, limits and data.">
+<link rel="canonical" href="https://winst0niuss.github.io/shopify-votely/faq">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="help.css">
+</head>
+<body>
+  <main>
+    <div class="top"><img src="img/icon.png" alt="" width="40" height="40"><b>Votely: Polls &amp; Waitlist</b></div>
+    <ul class="tabs" aria-label="Votely help">
+      <li><a href="tutorial">Tutorial</a></li>
+      <li><a href="docs">Documentation</a></li>
+      <li><a href="faq" aria-current="page">FAQ</a></li>
+      <li><a href="changelog">Changelog</a></li>
+    </ul>
+
+    <h1>FAQ</h1>
+    <p class="lead">Quick answers. Didn't find yours? Email <a href="mailto:chumachenko.vadym@gmail.com">chumachenko.vadym@gmail.com</a>.</p>
+
+    <h2>Setup</h2>
+    <details>
+      <summary>I created a poll, but it doesn't show on my store</summary>
+      <p>Check three things:</p>
+      <ol>
+        <li>The poll's <span class="ui">Status</span> is <span class="ui">Active — visible on store</span>. Draft polls stay hidden, and a scheduled poll shows a countdown until its start date.</li>
+        <li>The Votely block is added to your <b>published</b> theme and you clicked <span class="ui">Save</span> in the theme editor. The <span class="ui">Status</span> card on the Votely home page tells you if the block is found.</li>
+        <li>If the block has a <span class="ui">Poll ID</span>, it matches the poll (use <span class="ui">Copy ID</span> on the poll page). Leave it empty to show your oldest active poll.</li>
+      </ol>
+      <p>In the theme editor, the block shows a hint when the poll isn't live.</p>
+    </details>
+    <details>
+      <summary>I can't find Votely under Add block → Apps</summary>
+      <p>Your theme doesn't support app blocks on that template (older themes built from <code>.liquid</code> templates). Use the app embed: click <span class="ui">Turn on app embed</span> in Votely, choose the pages, and click <span class="ui">Save</span>. To place the poll exactly, paste <code>&lt;div class="votely-poll-here"&gt;&lt;/div&gt;</code> into a page or product description. See <a href="docs#embed">App embed</a>.</p>
+    </details>
+    <details>
+      <summary>Can I show different polls on different pages?</summary>
+      <p>Yes. Add a Votely block to each page and paste the poll's ID into the block's <span class="ui">Poll ID</span> field. Showing more than one active poll at a time needs the Pro plan.</p>
+    </details>
+    <details>
+      <summary>Does Votely work with my theme?</summary>
+      <p>Votely works with Online Store 2.0 themes through the poll block and the voting board block, and with any other theme through the app embed. The block uses your theme's font and adapts to phones.</p>
+    </details>
+
+    <h2>Voting</h2>
+    <details>
+      <summary>How does Votely stop the same customer from voting twice?</summary>
+      <p>For customers logged in to your store, Votely counts votes per customer account. For guests, it remembers the browser. A guest who switches to another browser or device, or clears site data, can vote again. Votely does not track IP addresses.</p>
+    </details>
+    <details>
+      <summary>Can customers vote for more than one option?</summary>
+      <p>Yes. Set <span class="ui">Votes per customer</span> from 1 to 10, or choose <span class="ui">No limit — one vote per option</span>. With the voting board, each option has its own <span class="ui">Vote</span> button.</p>
+    </details>
+    <details>
+      <summary>Can I hide the results from customers?</summary>
+      <p>Yes. Set <span class="ui">Show results to customers</span> to <span class="ui">After the poll ends</span> or <span class="ui">Never</span>. You always see the results in the app.</p>
+    </details>
+    <details>
+      <summary>Can I start over with zero votes?</summary>
+      <p>Yes. <span class="ui">Reset all votes</span> on the poll page deletes all votes, or use the reset icon to clear one option. Options and waitlist contacts stay.</p>
+    </details>
+    <details>
+      <summary>What happens when I reach the monthly vote limit?</summary>
+      <p>On Free, voting pauses and customers see “Voting is paused for now. Please check back later.” It resumes next month, or right away when you upgrade to Pro.</p>
+    </details>
+
+    <h2>Waitlist</h2>
+    <details>
+      <summary>Does Votely email the people on my waitlist?</summary>
+      <p>No. Votely collects the contacts and shows them in the app with the option each person chose. On Pro, export them with <span class="ui">Export CSV</span> and import the file into your email or SMS tool, for example Shopify Email or Klaviyo.</p>
+    </details>
+    <details>
+      <summary>Are waitlist contacts added to my Shopify customers?</summary>
+      <p>No. Votely keeps them in the app only, so customers aren't subscribed to anything without their consent.</p>
+    </details>
+    <details>
+      <summary>Can I ask my own question in the waitlist form?</summary>
+      <p>Yes. Turn on <span class="ui">Your own field</span> and write a <span class="ui">Question for your field</span>, for example “Which size do you need?”. Customers answer in up to 500 characters.</p>
+    </details>
+
+    <h2>Quizzes</h2>
+    <details>
+      <summary>How do I give a discount for a correct answer?</summary>
+      <p>Create the code in Shopify admin → Discounts, then paste it into <span class="ui">Discount code for correct answers</span> in the quiz. Customers see the code only after they answer correctly.</p>
+    </details>
+
+    <h2>Languages</h2>
+    <details>
+      <summary>Which languages does the poll support?</summary>
+      <p>Built-in storefront texts are translated into 30 languages automatically. Translate your question and options under <span class="ui">Translations</span> on the poll page; customers see the language they browse your store in.</p>
+    </details>
+
+    <h2>Plans and data</h2>
+    <details>
+      <summary>What's the difference between Free and Pro?</summary>
+      <p>Free: 1 active poll, 25 votes a month, up to 3 options and up to 10 waitlist contacts. Pro ($4.49/month or $44.90/year, 7-day free trial): unlimited polls, votes and contacts, up to 100 options, CSV export and no Votely branding. See <a href="docs#plans">Plans and limits</a>.</p>
+    </details>
+    <details>
+      <summary>What happens to my polls if I downgrade to Free?</summary>
+      <p>Your polls, options, votes and contacts stay. You can't add options beyond the Free limit or activate a second poll until you upgrade again.</p>
+    </details>
+    <details>
+      <summary>What data does Votely store, and what happens when I uninstall?</summary>
+      <p>Votely stores your polls, votes (only a one-way hash of the voter, no names or IPs) and the contacts customers chose to leave. It uses no tracking cookies and doesn't sell data. When you uninstall, Shopify asks the app to erase your store's data, and Votely deletes it. Details are in the <a href="https://votely.votely.workers.dev/privacy">privacy policy</a>. Export your waitlist before uninstalling.</p>
+    </details>
+
+    <footer>Votely: Polls &amp; Waitlist · <a href="https://apps.shopify.com/product-vote">Shopify App Store</a> · <a href="https://votely.votely.workers.dev/privacy">Privacy policy</a></footer>
+  </main>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "76807075799a4c879defb6611f18b595"}'></script>
+</body>
+</html>

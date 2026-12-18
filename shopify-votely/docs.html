@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votely documentation: polls, voting board, quizzes and waitlist for Shopify</title>
+<meta name="description" content="All Votely settings explained: poll types, options, waitlist fields, translations, theme block settings, the voting board, the app embed and plan limits.">
+<link rel="canonical" href="https://winst0niuss.github.io/shopify-votely/docs">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="help.css">
+</head>
+<body>
+  <main>
+    <div class="top"><img src="img/icon.png" alt="" width="40" height="40"><b>Votely: Polls &amp; Waitlist</b></div>
+    <ul class="tabs" aria-label="Votely help">
+      <li><a href="tutorial">Tutorial</a></li>
+      <li><a href="docs" aria-current="page">Documentation</a></li>
+      <li><a href="faq">FAQ</a></li>
+      <li><a href="changelog">Changelog</a></li>
+    </ul>
+
+    <h1>Documentation</h1>
+    <p class="lead">Every setting of Votely in one place. New to Votely? Start with the <a href="tutorial">tutorial</a>.</p>
+    <p>On this page: <a href="#home">Home page</a> · <a href="#poll">Poll settings</a> · <a href="#options">Options</a> · <a href="#waitlist">Waitlist</a> · <a href="#translations">Translations</a> · <a href="#results">Results</a> · <a href="#block">Votely poll block</a> · <a href="#board">Voting board</a> · <a href="#embed">App embed</a> · <a href="#plans">Plans</a></p>
+
+    <h2 id="home">Home page</h2>
+    <p>The <span class="ui">Polls</span> page lists all your polls. Filter them by <span class="ui">All</span>, <span class="ui">Active</span>, <span class="ui">Scheduled</span>, <span class="ui">Draft</span> or <span class="ui">Closed</span>, sort them by date, votes, waitlist signups or question, and copy a poll with the <span class="ui">Duplicate</span> icon. <span class="ui">Create poll</span> opens a new poll; <span class="ui">Plans</span> opens the plan page.</p>
+    <p>The <span class="ui">Status</span> card shows at a glance:</p>
+    <ul>
+      <li>how many polls are active or scheduled;</li>
+      <li>whether a Votely block is on your live theme, with an <span class="ui">Add to theme</span> button if it isn't;</li>
+      <li><span class="ui">Turn on app embed</span> and <span class="ui">Copy placement code</span> for themes without app blocks;</li>
+      <li>your plan, active polls, votes this month and waitlist contacts against the plan limits.</li>
+    </ul>
+    <p class="note">The theme check sees the block only after you click <span class="ui">Save</span> in the theme editor.</p>
+
+    <h2 id="poll">Poll settings</h2>
+    <p>Pick a template under <span class="ui">Start from a template</span> (available until the poll gets its first vote) or fill in the fields yourself.</p>
+    <table>
+      <thead><tr><th>Setting</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td class="ui">Type</td><td><b>Poll</b>: customers vote and see live results. <b>Quiz — one correct answer</b>: customers pick an answer, then see the correct one; right answers can get a discount code.</td></tr>
+        <tr><td class="ui">Status</td><td><b>Draft</b> (hidden), <b>Active — visible on store</b>, <b>Closed — results only</b>.</td></tr>
+        <tr><td class="ui">Question</td><td>Up to 200 characters. Hide it on the store with <span class="ui">Show question</span> in the block settings.</td></tr>
+        <tr><td class="ui">Discount code for correct answers</td><td>Quiz only, optional. Create the code in Shopify admin → Discounts first. Shown only after a correct answer.</td></tr>
+        <tr><td class="ui">Votes per customer</td><td>Poll only: 1 to 10 options, or <b>No limit — one vote per option</b>.</td></tr>
+        <tr><td class="ui">Show results to customers</td><td><b>After they vote</b>, <b>After the poll ends</b> or <b>Never</b>. You always see results in the app.</td></tr>
+        <tr><td class="ui">Order of options</td><td>Poll only: <b>As added</b>, <b>Newest first</b>, <b>Most votes first (leaderboard)</b>, <b>Fewest votes first</b>, <b>Alphabetical (A–Z)</b>. Vote-based orders apply once the customer sees the results.</td></tr>
+        <tr><td class="ui">Start date</td><td>Optional. Voting opens at the start of this day in your store's time zone; before that customers see a countdown.</td></tr>
+        <tr><td class="ui">End date</td><td>Optional. Voting closes at the end of this day; then the store shows the final results.</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="options">Options</h2>
+    <p>Each poll has 2 or more options (up to 3 on Free and 100 on Pro). Each option has a type:</p>
+    <ul>
+      <li><b>Text</b> — up to 100 characters.</li>
+      <li><b>Text + image</b> — upload a JPG, PNG, WebP or GIF up to 5 MB. Images are stored in your Shopify Files; Shopify asks you once to allow Votely to upload files.</li>
+      <li><b>Product</b> — pick a product from your store; Votely uses its name and first image. You can change the name shown to customers.</li>
+    </ul>
+    <p>Reorder options with the arrows, mark the <span class="ui">Correct</span> answer in a quiz, and remove options with the trash icon. Removing an option that already has votes asks for confirmation and deletes its votes when you save.</p>
+    <figure>
+      <img src="img/4-quiz-editor.jpg" alt="Votely poll editor: quiz options with the correct answer and a discount code" width="1200" height="675" loading="lazy">
+      <figcaption>The poll editor with a quiz, its correct answer and a discount code.</figcaption>
+    </figure>
+
+    <h2 id="waitlist">Waitlist (Contacts)</h2>
+    <p>Turn on <span class="ui">Collect contacts for the launch waitlist after voting</span> to show a signup form after a customer votes. Set each field to <b>Off</b>, <b>Optional</b> or <b>Required</b>:</p>
+    <ul>
+      <li><span class="ui">Name</span>, <span class="ui">Email</span> and <span class="ui">Phone</span> (international format, for example +1 555 123 4567);</li>
+      <li><span class="ui">Your own field</span> with your <span class="ui">Question for your field</span>; customers answer in their own words, up to 500 characters.</li>
+    </ul>
+    <p>Each contact is saved with the option the customer voted for. The form links to your store's privacy policy. Votely does not create Shopify customers and does not send emails — export the list and use your own email or SMS tool.</p>
+
+    <h2 id="translations">Translations</h2>
+    <p>Built-in storefront texts (buttons, messages, errors) are translated into 30 languages automatically. To translate your own question and options, choose a <span class="ui">Language</span> under <span class="ui">Translations</span> and fill in the fields. Customers see the poll in the language they browse your store in; empty fields show the original text.</p>
+    <p>The Votely admin is available in English, German, Spanish, French, Hebrew, Italian, Portuguese, Russian and Chinese and follows your Shopify admin language.</p>
+
+    <h2 id="results">Results, reset, duplicate and delete</h2>
+    <ul>
+      <li><span class="ui">Results</span> shows votes and share per option in the chosen order.</li>
+      <li><span class="ui">Reset all votes</span> or the reset icon of one option deletes votes; options and waitlist contacts stay, and customers can vote again.</li>
+      <li><span class="ui">Waitlist</span> lists every contact with the option and date. <span class="ui">Export CSV</span> (Pro) downloads it as a UTF-8 file that opens correctly in Excel and Google Sheets.</li>
+      <li><span class="ui">Duplicate</span> copies the question, settings, options and translations into a new draft, without votes, contacts or dates.</li>
+      <li><span class="ui">Delete poll</span> deletes the poll with all its votes and waitlist contacts.</li>
+    </ul>
+
+    <h2 id="block">Votely poll block</h2>
+    <p>Add it in the theme editor with <span class="ui">Add block</span> → <span class="ui">Apps</span> → <span class="ui">Votely poll</span>, or with the buttons in the app.</p>
+    <table>
+      <thead><tr><th>Setting</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td class="ui">Poll ID</td><td>Empty: shows your oldest active poll (if none, a scheduled poll with a countdown, then the last ended poll). Paste an ID from the app to show a specific poll.</td></tr>
+        <tr><td class="ui">Poll type</td><td>Match the type set in the app to see the right text settings.</td></tr>
+        <tr><td class="ui">Style, Accent color</td><td>Minimal, Card, Bold, Soft or Dark, plus your accent color.</td></tr>
+        <tr><td class="ui">Display</td><td>Show question, option text color, result bars (single color, multicolor or color by percentage), background color, corner radius, block width (Narrow, Wide, Full width), image size, enlarge photos, photos in results, votes per option, total votes, start and end dates, countdown timer.</td></tr>
+        <tr><td class="ui">Poll texts</td><td>Your own <span class="ui">Vote</span> and <span class="ui">Vote for more</span> button texts.</td></tr>
+        <tr><td class="ui">Waitlist texts</td><td>Heading, placeholders, button and thank-you message.</td></tr>
+        <tr><td class="ui">Quiz texts</td><td>Confetti for correct answers, correct and wrong answer messages, contact form heading.</td></tr>
+      </tbody>
+    </table>
+    <p>Leave text fields empty to use the built-in text in your store's language. The block uses your theme's font.</p>
+    <figure>
+      <img src="img/6-customize.jpg" alt="Votely block settings in the theme editor next to the styled poll" width="1200" height="675" loading="lazy">
+      <figcaption>Block settings in the theme editor.</figcaption>
+    </figure>
+
+    <h2 id="board">Votely voting board</h2>
+    <p>A block for Poll-type polls where every option gets its own <span class="ui">Vote</span> button and waitlist, so customers can vote for several designs without leaving the page. Add it with <span class="ui">Add voting board</span> on the poll page. It works best with <span class="ui">Votes per customer</span> set to <span class="ui">No limit</span>.</p>
+    <p>Settings: <span class="ui">Poll ID</span>, <span class="ui">Vote goal</span> (shows progress like 32 / 50 and “Goal reached!”), style, accent color, show question, block width (Full width by default), image size, enlarge photos, option text color, goal bar color, background color, corner radius, and the button, waitlist and thank-you texts.</p>
+
+    <h2 id="embed">App embed “Poll for any theme”</h2>
+    <p>For themes that don't support app blocks. Turn it on with <span class="ui">Turn on app embed</span> in the app, then choose where the poll goes at the end of the page: <span class="ui">Home page</span>, <span class="ui">Product pages</span>, <span class="ui">Collection pages</span>, <span class="ui">Other pages</span>. It has the same poll settings as the Votely poll block.</p>
+    <p>To place the poll exactly, paste the placement code into a page or product description:</p>
+    <p><code>&lt;div class="votely-poll-here"&gt;&lt;/div&gt;</code></p>
+    <p>To show a specific poll there, add its ID: <code>&lt;div class="votely-poll-here" data-poll-id="YOUR-POLL-ID"&gt;&lt;/div&gt;</code></p>
+    <p class="note">Turn the embed on and click <span class="ui">Save</span> in your published theme. In an unpublished copy the poll doesn't show on the live store.</p>
+
+    <h2 id="plans">Plans and limits</h2>
+    <table>
+      <thead><tr><th></th><th>Free</th><th>Pro — $4.49/month or $44.90/year</th></tr></thead>
+      <tbody>
+        <tr><td>Active polls</td><td>1 at a time</td><td>Unlimited</td></tr>
+        <tr><td>Votes per month</td><td>25</td><td>Unlimited</td></tr>
+        <tr><td>Options per poll</td><td>Up to 3</td><td>Up to 100</td></tr>
+        <tr><td>Waitlist contacts</td><td>Up to 10</td><td>Unlimited</td></tr>
+        <tr><td>Waitlist CSV export</td><td>—</td><td>Yes</td></tr>
+        <tr><td>“Powered by Votely” badge</td><td>Shown</td><td>Hidden</td></tr>
+      </tbody>
+    </table>
+    <p>Pro has a 7-day free trial. Polls, quizzes, the voting board, templates, scheduling, translations and all styles are on both plans. When the monthly vote limit is reached, voting pauses until the next month; when the waitlist limit is reached, the signup form is hidden. Stores that installed Votely before November 27, 2026 keep their earlier Free limits.</p>
+
+    <h2>Need help?</h2>
+    <p>See the <a href="faq">FAQ</a> or email <a href="mailto:chumachenko.vadym@gmail.com">chumachenko.vadym@gmail.com</a>.</p>
+
+    <footer>Votely: Polls &amp; Waitlist · <a href="https://apps.shopify.com/product-vote">Shopify App Store</a> · <a href="https://votely.votely.workers.dev/privacy">Privacy policy</a></footer>
+  </main>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "76807075799a4c879defb6611f18b595"}'></script>
+</body>
+</html>
