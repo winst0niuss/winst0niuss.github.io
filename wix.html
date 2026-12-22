@@ -6,16 +6,15 @@
 <title>Wix apps — winst0niuss</title>
 <meta name="description" content="Apps for Wix sites and online stores: size charts, quantity and wholesale discounts, make an offer, price on request and more.">
 <link rel="canonical" href="https://winst0niuss.github.io/wix">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#2742ea">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://winst0niuss.github.io/wix">
 <meta property="og:title" content="Wix apps — winst0niuss">
 <meta property="og:description" content="Apps for Wix sites and online stores: size charts, quantity and wholesale discounts, make an offer, price on request and more.">
-<meta property="og:image" content="https://winst0niuss.github.io/img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<meta property="og:image" content="https://winst0niuss.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="apps.css">
 </head>
@@ -23,7 +22,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="./"><img src="favicon.svg" alt="" width="30" height="30"><span>winst0niuss</span></a>
+      <a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32"><span>winst0niuss</span></a>
       <nav class="nav-links" aria-label="Main">
         <a href="./">Home</a>
         <a href="wix" aria-current="page">Apps</a>
@@ -32,7 +31,7 @@
     </div>
   </header>
 
-  <div class="page-head wix">
+  <div class="page-head">
     <div class="wrap page-title">
       <h1>Wix apps</h1>
       <p class="lead">For Wix sites and online stores. Each app solves a single problem and needs no code to set up.</p>
@@ -46,21 +45,31 @@
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5" stroke-linecap="round"/></svg>
           <input type="search" id="search" placeholder="Search apps" aria-label="Search Wix apps" autocomplete="off">
         </div>
-        <div class="chips" role="group" aria-label="Filter by price">
-          <button type="button" class="chip" data-filter="all" aria-pressed="true">Any price <b></b></button>
-          <button type="button" class="chip" data-filter="paid" aria-pressed="false">Paid <b></b></button>
-          <button type="button" class="chip" data-filter="free" aria-pressed="false">Free <b></b></button>
+        <div class="segments" role="group" aria-label="Filter by price">
+          <button type="button" data-filter="all" aria-pressed="true">Any price</button>
+          <button type="button" data-filter="paid" aria-pressed="false">Paid <b></b></button>
+          <button type="button" data-filter="free" aria-pressed="false">Free <b></b></button>
         </div>
-        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <p class="result-count" id="result-count" role="status"></p>
+      </div>
+      <div class="chips" role="group" aria-label="Filter by what you need">
+          <button type="button" class="chip" data-need-filter="all" aria-pressed="true">All apps</button>
+          <button type="button" class="chip" data-need-filter="discounts" aria-pressed="false">Discounts</button>
+          <button type="button" class="chip" data-need-filter="product" aria-pressed="false">Product pages</button>
+          <button type="button" class="chip" data-need-filter="orders" aria-pressed="false">Orders &amp; shipping</button>
+          <button type="button" class="chip" data-need-filter="bookings" aria-pressed="false">Bookings &amp; events</button>
+          <button type="button" class="chip" data-need-filter="engage" aria-pressed="false">Quizzes &amp; forms</button>
+          <button type="button" class="chip" data-need-filter="design" aria-pressed="false">Page design</button>
+          <button type="button" class="chip" data-need-filter="tools" aria-pressed="false">Compliance &amp; tools</button>
       </div>
     </div>
     <div class="empty" id="empty" hidden>
       <h2>No apps found</h2>
-      <p>Try another word or show apps at any price.</p>
+      <p>Try another word, or show every app again.</p>
       <button type="button" class="btn" id="reset">Clear search and filters</button>
     </div>
     <div class="apps">
-      <article class="app fitly">
+      <article class="app" id="fitly" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/fitly.png" alt="" width="64" height="64">
@@ -84,7 +93,7 @@
         </a>
       </article>
 
-      <article class="app offer">
+      <article class="app" id="quantity-discounts" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/quantity-discounts.png" alt="" width="64" height="64" loading="lazy">
@@ -108,7 +117,7 @@
         </a>
       </article>
 
-      <article class="app offer">
+      <article class="app" id="wholesale-prices" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/wholesale-prices.png" alt="" width="64" height="64" loading="lazy">
@@ -132,7 +141,7 @@
         </a>
       </article>
 
-      <article class="app size">
+      <article class="app" id="price-by-size" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/price-by-size.png" alt="" width="64" height="64" loading="lazy">
@@ -151,7 +160,7 @@
         </div>
       </article>
 
-      <article class="app offer">
+      <article class="app" id="make-offer-button" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/make-offer-button.png" alt="" width="64" height="64" loading="lazy">
@@ -175,7 +184,7 @@
         </a>
       </article>
 
-      <article class="app offer">
+      <article class="app" id="staff-pay-calculator" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/staff-pay-calculator.png" alt="" width="64" height="64" loading="lazy">
@@ -199,7 +208,7 @@
         </div>
       </article>
 
-      <article class="app fitly">
+      <article class="app" id="course-landing-page" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/course-landing-page.png" alt="" width="64" height="64" loading="lazy">
@@ -224,7 +233,7 @@
         </div>
       </article>
 
-      <article class="app size">
+      <article class="app" id="social-follower-counter" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/social-follower-counter.png" alt="" width="64" height="64" loading="lazy">
@@ -247,7 +256,7 @@
           <img src="img/social-follower-counter-screenshot.jpg" alt="Subscriber Counter for YouTube card with a channel avatar, name and a YouTube subscribers button" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="donation-goal" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/donation-goal.png" alt="" width="64" height="64" loading="lazy">
@@ -271,7 +280,7 @@
           <img src="img/donation-goal-screenshot.jpg" alt="Donation Goal cards in white, sunset and grape styles with a progress bar, donations and days left" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app">
+      <article class="app" id="social-media-card" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/social-media-card.png" alt="" width="64" height="64" loading="lazy">
@@ -295,7 +304,7 @@
           <img src="img/social-media-card-screenshot.jpg" alt="Social Media Card in list, tiles and buttons layouts with social network icons and follower counts" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app offer">
+      <article class="app" id="price-on-request" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/price-on-request.png" alt="" width="64" height="64" loading="lazy">
@@ -319,7 +328,7 @@
           <img src="img/price-on-request-screenshot.jpg" alt="Product page with Price on request and a Request a price button instead of the price" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="vinted-profile-badge" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/vinted-profile-badge.png" alt="" width="64" height="64" loading="lazy">
@@ -342,7 +351,7 @@
           <img src="img/vinted-profile-badge-screenshot.jpg" alt="Shop site with a Vinted Profile Badge in the sidebar: shop name, five stars with a 4.9 rating and 1,234 reviews, and a Follow on Vinted button" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="ask-seller-button" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/ask-seller-button.svg" alt="" width="64" height="64" loading="lazy">
@@ -365,7 +374,7 @@
           <img src="img/ask-seller-button-screenshot.jpg" alt="Product page with a mug and an Ask a question button under Add to Cart" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app">
+      <article class="app" id="digital-downloads" data-need="orders">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/digital-downloads.svg" alt="" width="64" height="64" loading="lazy">
@@ -388,7 +397,7 @@
           <img src="img/digital-downloads-screenshot.jpg" alt="Product page with a Your download card listing three files with Download buttons" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app offer">
+      <article class="app" id="ebay-seller-badge" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/ebay-seller-badge.png" alt="" width="64" height="64" loading="lazy">
@@ -411,7 +420,7 @@
           <img src="img/ebay-seller-badge-screenshot.jpg" alt="Shop site with a Seller Badge for eBay: seller name, 99.8% positive feedback with the feedback score, and a Shop on eBay button" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="also-available-on" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/also-available-on.svg" alt="" width="64" height="64" loading="lazy">
@@ -434,7 +443,7 @@
           <img src="img/also-available-on-screenshot.jpg" alt="Also available on bar under a product with Amazon, eBay, Etsy and Walmart buttons, and a country switcher on mobile" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="zip-delivery-checker" data-need="orders">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/zip-delivery-checker.svg" alt="" width="64" height="64" loading="lazy">
@@ -457,7 +466,7 @@
           <img src="img/zip-delivery-checker-screenshot.jpg" alt="Product page with a mug and a delivery check: We deliver to 10001, with delivery time, estimated cost and free delivery over $50" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app">
+      <article class="app" id="product-enquiry-buttons" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/product-enquiry-buttons.svg" alt="" width="64" height="64" loading="lazy">
@@ -480,7 +489,7 @@
           <img src="img/product-enquiry-buttons-screenshot.jpg" alt="Product page with a mug: Make an offer and Ask a question buttons under Add to Cart and Buy Now" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app">
+      <article class="app" id="shabbat-holiday-closing" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/shabbat-holiday-closing.svg" alt="" width="64" height="64" loading="lazy">
@@ -503,7 +512,7 @@
           <img src="img/shabbat-holiday-closing-screenshot.jpg" alt="Product page with a vase and a bar at the bottom: We're closed for Shabbat. Ordering reopens Saturday 5:22 PM EST" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="pricing-plans-table" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/pricing-plans-table.svg" alt="" width="64" height="64" loading="lazy">
@@ -526,7 +535,7 @@
           <img src="img/pricing-plans-table-screenshot.jpg" alt="Pricing table with Basic, Pro and Enterprise plans, the Yearly switch on, Pro marked Most popular and Enterprise with price on request" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="related-products" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/related-products.svg" alt="" width="64" height="64" loading="lazy">
@@ -549,7 +558,7 @@
           <img src="img/related-products-screenshot.jpg" alt="Product page with a You may also like block: tea cups, green tea, a strainer marked out of stock and a bamboo tray" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app offer">
+      <article class="app" id="restaurant-menu-app" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/restaurant-menu-app.svg" alt="" width="64" height="64" loading="lazy">
@@ -572,7 +581,7 @@
           <img src="img/restaurant-menu-app-screenshot.jpg" alt="A printable table card with a QR code next to a phone showing a café menu with coffee, prices and allergens" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app">
+      <article class="app" id="free-gift-with-purchase" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/free-gift-with-purchase.svg" alt="" width="64" height="64" loading="lazy">
@@ -595,7 +604,7 @@
           <img src="img/free-gift-with-purchase-screenshot.jpg" alt="Side cart with a Baseball Cap marked Free gift at $0.00 and a note: Your free Baseball Cap is in the cart" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="guestbook" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/guestbook.svg" alt="" width="64" height="64" loading="lazy">
@@ -618,7 +627,7 @@
           <img src="img/guestbook-screenshot.jpg" alt="Wedding guestbook with a Sign the guestbook button and message cards with emoji and a party photo" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="quiz-maker" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/quiz-maker.svg" alt="" width="64" height="64" loading="lazy">
@@ -641,7 +650,7 @@
           <img src="img/quiz-maker-screenshot.jpg" alt="Coffee quiz on a site: question 3 of 5 with a progress bar, the answer Cappuccino marked Correct and a Next button" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app offer">
+      <article class="app" id="giveaway-raffle" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/giveaway-raffle.svg" alt="" width="64" height="64" loading="lazy">
@@ -664,7 +673,7 @@
           <img src="img/giveaway-raffle-screenshot.jpg" alt="Giveaway form Win a $100 gift card with a countdown, name and email, a box to accept the Official Rules and an Enter giveaway button" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app">
+      <article class="app" id="plan-upgrade-switch" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/plan-upgrade-switch.svg" alt="" width="64" height="64" loading="lazy">
@@ -687,7 +696,7 @@
           <img src="img/plan-upgrade-switch-screenshot.jpg" alt="Change your plan block: your plan Starter, Unlimited and Unlimited Yearly with $19.33 credit for unused time, the first payment and Switch buttons" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="booking-rules" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/booking-rules.svg" alt="" width="64" height="64" loading="lazy">
@@ -710,7 +719,7 @@
           <img src="img/booking-rules-screenshot.jpg" alt="Shared space Studio with a yoga class and a studio rental, and a list of bookings the rules stopped" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="scratch-card-popup" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/scratch-card-popup.svg" alt="" width="64" height="64" loading="lazy">
@@ -733,7 +742,7 @@
           <img src="img/scratch-card-popup-screenshot.jpg" alt="Full screen popup with a teapot photo: Try your luck, a gold scratch card half scratched off showing 12% OFF, and a Reveal my prize link" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app offer">
+      <article class="app" id="tiered-discounts" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/tiered-discounts.svg" alt="" width="64" height="64" loading="lazy">
@@ -756,7 +765,7 @@
           <img src="img/tiered-discounts-screenshot.jpg" alt="Demo store product page with the Your Bundle Bonus window in the corner: 3 pcs in the cart and Unlock 20% OFF: Only Add 2 pcs" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="faq-accordion" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/faq-accordion.svg" alt="" width="64" height="64" loading="lazy">
@@ -779,7 +788,7 @@
           <img src="img/faq-accordion-screenshot.jpg" alt="Running shoe product page with a Shipping and returns FAQ accordion under the description and a Sizing set below" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app coral">
+      <article class="app" id="made-in-badge" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/made-in-badge.svg" alt="" width="64" height="64" loading="lazy">
@@ -802,7 +811,7 @@
           <img src="img/made-in-badge-screenshot.jpg" alt="Product page of a ceramic mug with a Made in USA badge and the US flag under the product name" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="vat-price-toggle" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/vat-price-toggle.png" alt="" width="64" height="64" loading="lazy">
@@ -825,7 +834,7 @@
           <img src="img/vat-price-toggle-screenshot.jpg" alt="Store gallery with prices shown excluding VAT, each with an Excl. VAT label, and the VAT switch in the corner" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="discount-links" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/discount-links.svg" alt="" width="64" height="64" loading="lazy">
@@ -848,7 +857,7 @@
           <img src="img/discount-links-screenshot.jpg" alt="Product page opened with a discount link: the cart shows the coupon applied and a banner says 15% off, code DLV1TEST is applied to your cart" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="bulk-digital-upload" data-need="orders">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/bulk-digital-upload.png" alt="" width="64" height="64" loading="lazy">
@@ -871,7 +880,7 @@
           <img src="img/bulk-digital-upload-screenshot.jpg" alt="Store page with three digital products created from a folder, and the app list showing each product as created" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app coral">
+      <article class="app" id="votely" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/votely.png" alt="" width="64" height="64" loading="lazy">
@@ -894,7 +903,7 @@
           <img src="img/votely-screenshot.jpg" alt="Product poll on a store page: three products with photos, then the results with percentages and a form to join the launch waitlist" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app fitly">
+      <article class="app" id="cloud-folder" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/cloud-folder.svg" alt="" width="64" height="64" loading="lazy">
@@ -917,7 +926,7 @@
           <img src="img/cloud-folder-screenshot.jpg" alt="File library from a Dropbox folder on a bakery site: product photos in a grid with previews, search, sorting and download buttons" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="refer-a-friend" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/refer-a-friend.png" alt="" width="64" height="64" loading="lazy">
@@ -940,7 +949,7 @@
           <img src="img/refer-a-friend-screenshot.jpg" alt="A cart with the friend's discount applied from the referral link, and the window after checkout with a personal link, the code EMMA-7K2Q and WhatsApp and Email buttons" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="guest-posts" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/guest-posts.png" alt="" width="64" height="64" loading="lazy">
@@ -963,7 +972,7 @@
           <img src="img/guest-posts-screenshot.jpg" alt="Write for us form on a blog: guidelines for authors, name, email, post title and a gardening post being written" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app coral">
+      <article class="app" id="event-submissions" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/event-submissions.png" alt="" width="64" height="64" loading="lazy">
@@ -986,7 +995,7 @@
           <img src="img/event-submissions-screenshot.jpg" alt="Submit an event form: event name, start and end time in the visitor's time zone, in person or online, venue, address and organizer link" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app fitly">
+      <article class="app" id="before-after-slider" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/before-after-slider.svg" alt="" width="64" height="64" loading="lazy">
@@ -1009,7 +1018,7 @@
           <img src="img/before-after-slider-screenshot.jpg" alt="Before and after slider: a dusty black car on the left and the same car washed on the right, and a dusty car dashboard next to the clean one" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="pdf-flipbook" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/pdf-flipbook.svg" alt="" width="64" height="64" loading="lazy">
@@ -1032,7 +1041,7 @@
           <img src="img/pdf-flipbook-screenshot.jpg" alt="A furniture catalog PDF shown as an open book: living room and kitchen pages with products, prices and Shop now links" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app">
+      <article class="app" id="cookie-banner" data-need="tools">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/cookie-banner.png" alt="" width="64" height="64" loading="lazy">
@@ -1055,7 +1064,7 @@
           <img src="img/cookie-banner-screenshot.jpg" alt="A ceramics store with a cookie consent bar at the bottom: Reject all, Customize and Accept all, and the same banner on a phone" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app coral">
+      <article class="app" id="accessibility-widget" data-need="tools">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/accessibility-widget.png" alt="" width="64" height="64" loading="lazy">
@@ -1078,7 +1087,7 @@
           <img src="img/accessibility-widget-screenshot.jpg" alt="A tea store with the accessibility panel open: text size, contrast and nine tools, and the same panel on a phone" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app size">
+      <article class="app" id="cost-calculator" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/cost-calculator.png" alt="" width="64" height="64" loading="lazy">
@@ -1101,7 +1110,7 @@
           <img src="img/cost-calculator-screenshot.jpg" alt="A cleaning price calculator: cleaning type Deep clean and extra Inside oven chosen, and an estimated total of $235 with a line-by-line breakdown" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app fitly">
+      <article class="app" id="cms-import-preview" data-need="tools">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/cms-import-preview.png" alt="" width="64" height="64" loading="lazy">
@@ -1124,7 +1133,7 @@
           <img src="img/cms-import-preview-screenshot.jpg" alt="CSV check results: 2 new rows, 2 changed rows and 2 rows with errors, and rows showing Price 34 → 36, Price not a number and a brand that does not exist" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="redirect-checker" data-need="tools">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/redirect-checker.png" alt="" width="64" height="64" loading="lazy">
@@ -1147,7 +1156,7 @@
           <img src="img/redirect-checker-screenshot.jpg" alt="Redirect check results: 9 of 9 URLs checked, 2 OK, 2 warnings and 5 errors, with rows for a missing page, a wrong page and a redirect to the home page" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app coral">
+      <article class="app" id="dimensional-shipping" data-need="orders">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/dimensional-shipping.png" alt="" width="64" height="64" loading="lazy">
@@ -1170,7 +1179,7 @@
           <img src="img/dimensional-shipping-screenshot.jpg" alt="Checkout with the delivery methods Standard, $25.00, 3–5 business days, and Express, $45.00, 1–2 business days, on desktop and on a phone" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app size">
+      <article class="app" id="order-profit" data-need="orders">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/order-profit.png" alt="" width="64" height="64" loading="lazy">
@@ -1193,7 +1202,7 @@
           <img src="img/order-profit-screenshot.jpg" alt="See the real profit of every order: net profit $223.70, margin 42.9%, revenue without tax and refunds $522.00 and 1 order at a loss, and where the money went: product cost, shipping, payment fees and packaging" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app fitly">
+      <article class="app" id="preorder-board" data-need="orders">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/preorder-board.png" alt="" width="64" height="64" loading="lazy">
@@ -1216,7 +1225,7 @@
           <img src="img/preorder-board-screenshot.jpg" alt="Product page of a stoneware mug with the badge Pre-order, Ships by February 2, 2027, on desktop and on a phone" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="event-import" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/event-import.png" alt="" width="64" height="64" loading="lazy">
@@ -1239,7 +1248,7 @@
           <img src="img/event-import-screenshot.jpg" alt="Preview of a CSV file with 8 event rows: 2 new, 3 changed, 2 without changes and 1 with errors, and the import result: 2 events created and 3 updated" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app coral">
+      <article class="app" id="free-shipping-bar" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/free-shipping-bar.svg" alt="" width="64" height="64" loading="lazy">
@@ -1262,7 +1271,7 @@
           <img src="img/free-shipping-bar-screenshot.jpg" alt="A store page with a bar at the top and in the side cart: Add $32 more for free shipping, with a progress line" width="1200" height="900" loading="lazy">
         </a>
       </article>
-      <article class="app size">
+      <article class="app" id="gift-wrap" data-need="orders">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/gift-wrap.png" alt="" width="64" height="64" loading="lazy">
@@ -1285,7 +1294,7 @@
           <img src="img/gift-wrap-screenshot.jpg" alt="Side cart with a vase and Gift wrap: Kraft box with the gift message To Anna, From Tom, the gift wrap window with wrapping styles and note fields, and the block in a phone cart" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app fitly">
+      <article class="app" id="holiday-decor" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/holiday-decor.png" alt="" width="64" height="64" loading="lazy">
@@ -1309,7 +1318,7 @@
           <img src="img/holiday-decor-screenshot.jpg" alt="A gift shop on desktop and on a phone with falling snow, a garland of lights and a red sale bar: Holiday sale: 25% off all gifts, Ends in 2d 05h 40m 54s, Shop the sale" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="sale-countdown-bar" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/sale-countdown-bar.png" alt="" width="64" height="64" loading="lazy">
@@ -1332,7 +1341,7 @@
           <img src="img/sale-countdown-bar-screenshot.jpg" alt="A store page with a red sale bar at the top: Flash sale ends in, a countdown in hours, minutes and seconds, and the button Shop the sale" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app coral">
+      <article class="app" id="product-quiz" data-need="engage">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/product-quiz.png" alt="" width="64" height="64" loading="lazy">
@@ -1355,7 +1364,7 @@
           <img src="img/product-quiz-screenshot.jpg" alt="A tea shop quiz: the question Which teapot catches your eye with photo answers, and the result Slow morning ritual with three recommended products, prices and View product links" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app size">
+      <article class="app" id="buy-x-get-y" data-need="discounts">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/buy-x-get-y.png" alt="" width="64" height="64" loading="lazy">
@@ -1378,7 +1387,7 @@
           <img src="img/buy-x-get-y-screenshot.jpg" alt="A product page with a Buy 1, get 1 free block and the button Add 2 to cart, next to a side cart where the deal gives one Baseball Cap free" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app fitly">
+      <article class="app" id="holiday-effects" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/holiday-effects.png" alt="" width="64" height="64" loading="lazy">
@@ -1401,7 +1410,7 @@
           <img src="img/holiday-effects-screenshot.jpg" alt="A store page with balloons falling for the store birthday on desktop and hearts on a phone, with the title Effects for every holiday, set it once for the whole year" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="event-calendar" data-need="bookings">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/event-calendar.png" alt="" width="64" height="64" loading="lazy">
@@ -1424,7 +1433,7 @@
           <img src="img/event-calendar-screenshot.jpg" alt="A studio site with a December month view of events and an open event card with Add to calendar, with the title Event calendar that syncs from any iCal link" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app coral">
+      <article class="app" id="number-counter" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/number-counter.png" alt="" width="64" height="64" loading="lazy">
@@ -1447,7 +1456,7 @@
           <img src="img/number-counter-screenshot.jpg" alt="Two blocks of animated counters, Our year in numbers on white cards and a dark block with meals served, volunteers and funds raised, with the title Animated counters for your best numbers" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app size">
+      <article class="app" id="photo-reviews" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/photo-reviews.png" alt="" width="64" height="64" loading="lazy">
@@ -1470,7 +1479,7 @@
           <img src="img/photo-reviews-screenshot.jpg" alt="A mug product page with 4.8 stars under its name and the reviews block with the Customer photos strip and a review with the store's reply, with the title Photo reviews and star ratings" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app fitly">
+      <article class="app" id="qr-code-generator" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/qr-code-generator.png" alt="" width="64" height="64" loading="lazy">
@@ -1494,7 +1503,7 @@
           <img src="img/qr-code-generator-screenshot.jpg" alt="A Bloom Café card with a green QR code with the café logo in the center and the caption Scan for our menu, next to the preview, with the title QR codes with your logo and colors" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="logo-slider" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/logo-slider.png" alt="" width="64" height="64" loading="lazy">
@@ -1518,7 +1527,7 @@
           <img src="img/logo-slider-screenshot.jpg" alt="A Bright Studio page with a row of client logos under Trusted by leading brands, next to the app's live preview, with the title Client logos that move on your site" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app offer">
+      <article class="app" id="age-verification" data-need="tools">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/age-verification.png" alt="" width="64" height="64" loading="lazy">
@@ -1542,7 +1551,7 @@
           <img src="img/age-verification-screenshot.jpg" alt="The Oak &amp; Cellar wine shop covered by a dark popup with its logo asking Are you 18 or older?, a phone with the same popup at 21+, and the title Age verification before your site shows" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app size">
+      <article class="app" id="timeline" data-need="design">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/timeline.png" alt="" width="64" height="64" loading="lazy">
@@ -1566,7 +1575,7 @@
           <img src="img/timeline-screenshot.jpg" alt="The Our story page of the Harbor Bean coffee shop with a two-sided timeline of events with pictures from 2014, with the title Tell your story on a beautiful timeline" width="1200" height="900" loading="lazy">
         </div>
       </article>
-      <article class="app fitly">
+      <article class="app" id="trust-badges" data-need="product">
         <div class="app-copy">
           <div class="app-top">
             <img src="img/trust-badges.png" alt="" width="64" height="64" loading="lazy">
@@ -1596,13 +1605,14 @@
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <a class="brand" href="./"><img src="favicon.svg" alt="" width="30" height="30"><span>winst0niuss</span></a>
+        <a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32"><span>winst0niuss</span></a>
         <p>Small, focused apps for Wix. Each one does a single job.</p>
       </div>
       <nav aria-labelledby="footer-apps">
         <h2 id="footer-apps">Apps</h2>
         <ul>
-          <li><a href="wix">Wix apps</a></li>
+          <li><a href="wix">All Wix apps</a></li>
+          <li><a href="wix?price=free">Free apps</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="footer-info">

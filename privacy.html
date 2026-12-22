@@ -6,32 +6,34 @@
 <title>Privacy policies — winst0niuss</title>
 <meta name="description" content="Privacy policies of winst0niuss apps and of this website.">
 <link rel="canonical" href="https://winst0niuss.github.io/privacy">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#2742ea">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://winst0niuss.github.io/privacy">
 <meta property="og:title" content="Privacy policies — winst0niuss">
 <meta property="og:description" content="Privacy policies of winst0niuss apps and of this website.">
-<meta property="og:image" content="https://winst0niuss.github.io/img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<meta property="og:image" content="https://winst0niuss.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <style>
-  /* Текст политики: узкая колонка для удобного чтения */
-  .prose { max-width:760px; color:var(--soft); }
-  .prose a { color:var(--accent); }
-  .prose h2 { margin:40px 0 10px; padding-top:20px; border-top:1px solid var(--line); color:var(--ink); font:600 1.4rem/1.25 var(--body); }
-  .prose p, .prose ul { margin:0 0 12px; }
-  .prose ul { padding-left:22px; }
-  .prose li { margin-bottom:6px; }
+  /* Списки политик — в колонки, текст — узкой колонкой */
+  .prose { color:var(--soft); }
+  .prose a { color:var(--accent); text-underline-offset:.15em; }
+  .prose h2 { margin:56px 0 16px; color:var(--ink); font-size:clamp(1.7rem, 3vw, 2.2rem); }
+  .prose h2:first-child { margin-top:0; }
+  .prose p { max-width:68ch; margin:0 0 12px; }
+  .prose ul { columns:3 300px; column-gap:40px; margin:0; padding:0; list-style:none; }
+  .prose li { break-inside:avoid; }
+  .prose li a { display:block; padding:7px 0; text-decoration:none; }
+  .prose li a:hover { text-decoration:underline; }
 </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="./"><img src="favicon.svg" alt="" width="30" height="30"><span>winst0niuss</span></a>
+      <a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32"><span>winst0niuss</span></a>
       <nav class="nav-links" aria-label="Main">
         <a href="./">Home</a>
         <a href="wix">Apps</a>
@@ -48,7 +50,6 @@
   </div>
 
   <main class="wrap section prose" id="main">
-    <p>Choose your app:</p>
     <h2>Wix apps</h2>
     <ul>
       <li><a href="fitly/privacy">Fitly Size Chart privacy policy</a></li>
@@ -97,6 +98,7 @@
       <li><a href="accessibility-widget/privacy">Accessibility Widget: WCAG EAA privacy policy</a></li>
       <li><a href="cost-calculator/privacy">Cost Calculator: Price Quotes privacy policy</a></li>
       <li><a href="cms-import-preview/privacy">CMS Import: CSV Preview privacy policy</a></li>
+      <li><a href="redirect-checker/privacy">Redirect Checker: 301 &amp; 404 privacy policy</a></li>
       <li><a href="dimensional-shipping/privacy">Dimensional Shipping Rates privacy policy</a></li>
       <li><a href="order-profit/privacy">Order Profit: Margin Tracker privacy policy</a></li>
       <li><a href="preorder-board/privacy">Preorder Delays: Ship Dates privacy policy</a></li>
@@ -135,13 +137,14 @@
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <a class="brand" href="./"><img src="favicon.svg" alt="" width="30" height="30"><span>winst0niuss</span></a>
+        <a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32"><span>winst0niuss</span></a>
         <p>Small, focused apps for Wix. Each one does a single job.</p>
       </div>
       <nav aria-labelledby="footer-apps">
         <h2 id="footer-apps">Apps</h2>
         <ul>
-          <li><a href="wix">Wix apps</a></li>
+          <li><a href="wix">All Wix apps</a></li>
+          <li><a href="wix?price=free">Free apps</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="footer-info">

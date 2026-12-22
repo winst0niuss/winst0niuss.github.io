@@ -6,43 +6,32 @@
 <title>Contact — winst0niuss</title>
 <meta name="description" content="Questions, bugs or ideas about winst0niuss apps for Wix: email, Telegram and GitHub.">
 <link rel="canonical" href="https://winst0niuss.github.io/contact">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#2742ea">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://winst0niuss.github.io/contact">
 <meta property="og:title" content="Contact — winst0niuss">
 <meta property="og:description" content="Questions, bugs or ideas about winst0niuss apps for Wix: email, Telegram and GitHub.">
-<meta property="og:image" content="https://winst0niuss.github.io/img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<meta property="og:image" content="https://winst0niuss.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 <style>
-  /* Карточки контактов появляются по очереди */
-  .contact { animation:rise .7s cubic-bezier(.2,.8,.2,1) both; }
-  @keyframes rise { from { opacity:0; transform:translateY(16px); } }
-
-  .contacts { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap:12px; max-width:900px; margin:0; padding:0; list-style:none; }
-  .contacts li { margin:0; }
-  .contact { --brand:#16192c; display:flex; align-items:center; gap:16px; padding:14px 16px; border:1px solid var(--line); border-radius:16px; background:var(--panel); color:var(--ink); text-decoration:none; transition:transform .2s, border-color .2s, background-color .2s; }
-  .contacts li:nth-child(1) .contact { animation-delay:.2s; }
-  .contacts li:nth-child(2) .contact { animation-delay:.28s; }
-  .contacts li:nth-child(3) .contact { animation-delay:.36s; }
-  .contacts li:nth-child(4) .contact { animation-delay:.44s; }
-  .contact:hover { transform:translateY(-3px); border-color:var(--brand); background:var(--panel-2); }
-  .gmail { --brand:#ea4335; }
-  .telegram { --brand:#26a5e4; }
-  .icon { flex:none; display:grid; place-items:center; width:48px; height:48px; border-radius:12px; background:var(--panel-2); transition:transform .25s cubic-bezier(.2,.8,.2,1); }
-  .icon svg { width:26px; height:26px; fill:var(--brand); }
-  .contact:hover .icon { transform:scale(1.1) rotate(-6deg); }
-  .text { min-width:0; }
-  .kind { display:block; color:var(--muted); font:500 12px var(--body); }
-  .value { display:block; font-size:18px; line-height:1.35; overflow-wrap:anywhere; }
-
-  @media (prefers-reduced-motion:reduce) {
-    .contact, .icon { animation:none; transition:none; }
-    .contact:hover { transform:none; }
-    .contact:hover .icon { transform:none; }
+  /* Контакты: крупные строки во всю ширину, каждая — ссылка */
+  .contacts { margin:0; padding:0; border-top:3px solid var(--ink); list-style:none; }
+  .contact { display:grid; grid-template-columns:56px minmax(90px, 1fr) minmax(0, 4fr) 32px; align-items:center; gap:clamp(12px, 2.4vw, 28px); padding:clamp(18px, 2.6vw, 30px) 0; border-bottom:1px solid var(--line-2); text-decoration:none; transition:color .15s; }
+  .contact:hover { color:var(--accent); }
+  .icon { display:grid; place-items:center; width:56px; height:56px; border-radius:16px; background:var(--tint); color:var(--accent); transition:background-color .15s, color .15s; }
+  .contact:hover .icon { background:var(--accent); color:#fff; }
+  .icon svg { width:26px; height:26px; fill:currentColor; }
+  .kind { color:var(--muted); }
+  .value { font:700 clamp(.95rem, 4.4vw, 2.2rem)/1.15 var(--display); letter-spacing:-.02em; overflow-wrap:anywhere; }
+  .arrow { width:28px; height:28px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:transform .25s var(--ease); }
+  .contact:hover .arrow { transform:translateX(6px); }
+  @media (max-width:640px) {
+    .contact { grid-template-columns:48px minmax(0, 1fr); gap:2px 14px; }
+    .icon { grid-row:span 2; width:48px; height:48px; border-radius:14px; }
+    .arrow { display:none; }
   }
 </style>
 </head>
@@ -55,7 +44,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a class="brand" href="./"><img src="favicon.svg" alt="" width="30" height="30"><span>winst0niuss</span></a>
+      <a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32"><span>winst0niuss</span></a>
       <nav class="nav-links" aria-label="Main">
         <a href="./">Home</a>
         <a href="wix">Apps</a>
@@ -73,23 +62,24 @@
 
   <main class="wrap section" id="main">
     <ul class="contacts">
-      <li><a class="contact gmail" href="mailto:chumachenko.vadym@gmail.com"><span class="icon"><svg aria-hidden="true"><use href="#icon-gmail"/></svg></span><span class="text"><span class="kind">Email</span><span class="value">chumachenko.vadym@gmail.com</span></span></a></li>
-      <li><a class="contact gmail" href="mailto:winst0niuss@gmail.com"><span class="icon"><svg aria-hidden="true"><use href="#icon-gmail"/></svg></span><span class="text"><span class="kind">Email</span><span class="value">winst0niuss@gmail.com</span></span></a></li>
-      <li><a class="contact telegram" href="https://t.me/winst0niuss"><span class="icon"><svg aria-hidden="true"><use href="#icon-telegram"/></svg></span><span class="text"><span class="kind">Telegram</span><span class="value">@winst0niuss</span></span></a></li>
-      <li><a class="contact" href="https://github.com/winst0niuss"><span class="icon"><svg aria-hidden="true"><use href="#icon-github"/></svg></span><span class="text"><span class="kind">GitHub</span><span class="value">winst0niuss</span></span></a></li>
+      <li><a class="contact" href="mailto:chumachenko.vadym@gmail.com"><span class="icon"><svg aria-hidden="true"><use href="#icon-gmail"/></svg></span><span class="kind">Email</span><span class="value">chumachenko.vadym@gmail.com</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li>
+      <li><a class="contact" href="mailto:winst0niuss@gmail.com"><span class="icon"><svg aria-hidden="true"><use href="#icon-gmail"/></svg></span><span class="kind">Email</span><span class="value">winst0niuss@gmail.com</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li>
+      <li><a class="contact" href="https://t.me/winst0niuss"><span class="icon"><svg aria-hidden="true"><use href="#icon-telegram"/></svg></span><span class="kind">Telegram</span><span class="value">@winst0niuss</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li>
+      <li><a class="contact" href="https://github.com/winst0niuss"><span class="icon"><svg aria-hidden="true"><use href="#icon-github"/></svg></span><span class="kind">GitHub</span><span class="value">winst0niuss</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a></li>
     </ul>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <a class="brand" href="./"><img src="favicon.svg" alt="" width="30" height="30"><span>winst0niuss</span></a>
+        <a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="32"><span>winst0niuss</span></a>
         <p>Small, focused apps for Wix. Each one does a single job.</p>
       </div>
       <nav aria-labelledby="footer-apps">
         <h2 id="footer-apps">Apps</h2>
         <ul>
-          <li><a href="wix">Wix apps</a></li>
+          <li><a href="wix">All Wix apps</a></li>
+          <li><a href="wix?price=free">Free apps</a></li>
         </ul>
       </nav>
       <nav aria-labelledby="footer-info">

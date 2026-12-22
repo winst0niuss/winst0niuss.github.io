@@ -1,0 +1,82 @@
+/* Главная: синий первый экран, полка с иконками всех приложений, популярные, бесплатные, шаги, контакт */
+.hero { padding-bottom:clamp(180px, 24vw, 300px); }
+.hero-text { display:grid; grid-template-columns:minmax(0, 7fr) minmax(0, 5fr); gap:24px clamp(32px, 6vw, 88px); align-items:end; padding-top:clamp(20px, 2.6vw, 36px); padding-bottom:clamp(28px, 3vw, 40px); }
+.hero h1 { margin:0; font-size:clamp(2.9rem, 6.6vw, 5.5rem); font-weight:700; line-height:.98; letter-spacing:-.035em; }
+.hero p { margin:0 0 18px; font-size:clamp(17px, 1.6vw, 20px); line-height:1.45; color:var(--on-accent); text-wrap:pretty; }
+.hero .search { display:flex; padding:6px; border-radius:16px; background:#fff; color:var(--ink); }
+.hero .search svg { left:20px; }
+.hero .search input { flex:1; min-width:0; border:0; font-size:18px; }
+.hero .search input:focus-visible { outline:0; }
+.hero .search:focus-within { box-shadow:0 0 0 4px var(--sun); }
+.hero .search button { flex:none; min-height:48px; padding:10px 22px; border:0; border-radius:11px; background:var(--ink); color:#fff; font-weight:600; cursor:pointer; transition:background-color .15s; }
+.hero .search button:hover { background:var(--accent-dark); }
+
+/* Полка: белая панель наполовину на синем поле */
+.shelf-wrap { margin-top:calc(-1 * clamp(180px, 24vw, 300px)); }
+.shelf { padding:clamp(16px, 2.2vw, 28px); border-radius:clamp(22px, 2.6vw, 34px); background:#fff; box-shadow:0 30px 80px -20px rgba(11,16,48,.32), 0 2px 10px rgba(11,16,48,.08); }
+/* Стена иконок: --cols в ряд, последняя плитка занимает остаток ряда. Высота задана до загрузки, чтобы страница не прыгала */
+.wall { --cols:14; --gap:clamp(6px, 1vw, 12px); display:flex; flex-wrap:wrap; gap:var(--gap); min-height:420px; margin:clamp(14px, 1.6vw, 20px) 0; padding:0; list-style:none; align-content:start; }
+.wall li { width:calc((100% - (var(--cols) - 1) * var(--gap)) / var(--cols)); transition:opacity .3s, transform .4s var(--ease); animation:pop .5s var(--ease) backwards; animation-delay:calc(var(--i) * 9ms); }
+@keyframes pop { from { opacity:0; transform:scale(.5); } }
+.wall a { display:block; border-radius:24%; }
+.wall li:not(.all) a { transition:transform .25s var(--ease); }
+.wall img { display:block; width:100%; height:auto; aspect-ratio:1; border-radius:24%; box-shadow:0 0 0 1px rgba(11,16,48,.07); }
+.wall li:not(.all) a:is(:hover, :focus-visible) { transform:translateY(-5px) scale(1.12); }
+.wall .off { opacity:.13; transform:scale(.8); }
+.wall .all { flex:1 1 170px; }
+.wall .all a { display:flex; align-items:center; justify-content:center; height:100%; min-height:48px; padding:8px 14px; border-radius:18px; background:var(--accent); color:#fff; font-weight:600; line-height:1.2; text-align:center; text-decoration:none; transition:background-color .15s; }
+.wall .all a:hover { background:var(--accent-dark); }
+/* Строка под стеной: сколько приложений или название того, на которое навели */
+.readout { min-height:1.5em; margin:0; font-size:17px; line-height:1.5; color:var(--muted); }
+.readout p { margin:0; }
+.readout strong { margin-right:8px; color:var(--ink); }
+.readout:has(#caption:not(:empty)) #status { position:absolute; clip-path:inset(50%); }
+
+/* Популярные: две крупные карточки, под ними — по три */
+.head-row { display:flex; flex-wrap:wrap; align-items:end; justify-content:space-between; gap:16px; }
+.popular { grid-template-columns:repeat(6, minmax(0, 1fr)); min-height:600px; }
+.popular .app { grid-column:span 2; }
+.popular .app:nth-child(-n+2) { grid-column:span 3; }
+.popular .app:nth-child(-n+2) h3 { font-size:1.9rem; }
+.popular .app:nth-child(-n+2) .app-top img { width:64px; height:64px; border-radius:16px; }
+.popular :is(ul, [href$="/terms"], [href$="/privacy"]) { display:none; }
+
+/* Бесплатные: жёлтое поле во всю ширину */
+.free-apps { margin-top:clamp(64px, 9vw, 120px); padding-block:clamp(48px, 7vw, 96px); background:var(--sun); }
+.free-apps h2 { margin:0; font-size:clamp(2rem, 4.6vw, 3.4rem); font-weight:700; line-height:1.05; letter-spacing:-.025em; }
+.free-list { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(24px, 3vw, 40px) clamp(20px, 3vw, 40px); margin:clamp(28px, 4vw, 52px) 0 0; padding:0; list-style:none; }
+.free-list a { display:grid; grid-template-columns:auto minmax(0, 1fr); gap:0 16px; align-items:start; text-decoration:none; }
+.free-list img { grid-row:span 2; width:64px; height:64px; border-radius:16px; transition:transform .25s var(--ease); }
+.free-list a:hover img { transform:translateY(-4px) rotate(-4deg); }
+.free-list strong { font:700 1.25rem/1.2 var(--display); }
+.free-list a:hover strong { text-decoration:underline; text-underline-offset:.15em; }
+.free-list span { margin-top:4px; font-size:16px; line-height:1.4; color:#453300; }
+.free-apps :focus-visible { outline-color:var(--ink); }
+
+/* Шаги: крупные заголовки над линией */
+.steps { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(20px, 3vw, 40px); margin:clamp(28px, 4vw, 52px) 0 0; padding:0; list-style:none; }
+.steps li { padding-top:20px; border-top:3px solid var(--ink); }
+.steps h3 { margin:0 0 8px; font-size:1.6rem; font-weight:700; line-height:1.12; letter-spacing:-.015em; }
+.steps p { margin:0; color:var(--soft); text-wrap:pretty; }
+
+/* Контакт: продолжается подвалом */
+.ask { margin-top:clamp(64px, 9vw, 120px); padding-block:clamp(56px, 8vw, 104px); background:var(--navy); color:#fff; }
+.ask .wrap { display:grid; grid-template-columns:minmax(0, 7fr) minmax(0, 5fr); gap:24px clamp(32px, 6vw, 88px); align-items:end; }
+.ask h2 { margin:0; font-size:clamp(2.2rem, 5.6vw, 4.2rem); font-weight:700; line-height:1.02; letter-spacing:-.03em; }
+.ask p { margin:0 0 24px; font-size:19px; color:#b4bada; }
+.site-footer { margin-top:0; }
+
+@media (max-width:1000px) {
+  .hero-text, .ask .wrap { grid-template-columns:minmax(0, 1fr); }
+  .wall { --cols:11; }
+  .popular .app, .popular .app:nth-child(-n+2) { grid-column:span 3; }
+  .free-list { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width:640px) {
+  .wall { --cols:7; min-height:440px; }
+  .popular .app, .popular .app:nth-child(-n+2) { grid-column:1 / -1; }
+  .popular .app:nth-child(-n+2) h3 { font-size:1.4rem; }
+  .popular .app:nth-child(-n+2) .app-top img { width:52px; height:52px; border-radius:13px; }
+  .free-list, .steps { grid-template-columns:minmax(0, 1fr); }
+  .shelf .chips { margin-inline:-16px; }
+}
