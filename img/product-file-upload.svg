@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Product File Upload: товар (кружка) с фото покупателя и знаком «загрузить».
+     Основной #5CCBFF, тёмный #13203F, акцент #F0402F -->
+<rect width="1000" height="1000" fill="#5CCBFF"/>
+<path d="M690 508 H750 Q857 508 857 610 V636 Q857 730 750 730 H690" fill="none" stroke="#13203F" stroke-width="86"/>
+<path d="M150 200 H670 Q720 200 720 250 V730 Q720 890 560 890 H260 Q100 890 100 730 V250 Q100 200 150 200Z" fill="#13203F"/>
+<clipPath id="photo"><rect x="172" y="325" width="476" height="430" rx="56"/></clipPath>
+<g clip-path="url(#photo)">
+<rect x="172" y="325" width="476" height="430" fill="#fff"/>
+<circle cx="298" cy="442" r="56" fill="#FFC21F"/>
+<path d="M140 790 L268 628 Q298 592 328 628 L362 668 L472 514 Q500 478 528 514 L728 790Z" fill="#1683D8"/>
+</g>
+<circle cx="722" cy="268" r="204" fill="#5CCBFF"/>
+<circle cx="722" cy="268" r="168" fill="#F0402F"/>
+<path d="M722 352 V190 M642 262 L722 182 L802 262" fill="none" stroke="#fff" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

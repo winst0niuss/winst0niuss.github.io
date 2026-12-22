@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
-<!-- icon-3-bubble-envelope (выбор пользователя 2026-11-04; конверт по центру тела пузыря 500,430): градиент #E91EFF>#7B2FF7>#2F6BFF; знак #FFF8EC, конверт #4C1D95, акцент #FFC83D -->
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E91EFF"/><stop offset="0.5" stop-color="#7B2FF7"/><stop offset="1" stop-color="#2F6BFF"/></linearGradient>
-</defs>
-<rect width="1000" height="1000" fill="url(#bg)"/>
-<path d="M170 215 H830 V645 H400 L260 785 V645 H170 Z" fill="#FFF8EC" stroke="#FFF8EC" stroke-width="90" stroke-linejoin="round"/>
-<rect x="270" y="290" width="460" height="280" rx="44" fill="#4C1D95"/>
-<path d="M292 327 L500 477 L708 327" fill="none" stroke="#FFF8EC" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="800" cy="215" r="95" fill="#FFB020"/>
+<!-- Вопрос покупателя (белый пузырь) и ответ продавца (жёлтый пузырь с галочкой): плоско, фон #D6402B и один акцент #FFC83D -->
+<rect width="1000" height="1000" fill="#D6402B"/>
+<path d="M210 120 H650 A100 100 0 0 1 750 220 V570 A100 100 0 0 1 650 670 H330 L190 800 V668 A100 100 0 0 1 110 570 V220 A100 100 0 0 1 210 120 Z" fill="#FFFFFF"/>
+<g transform="translate(-28 -14)">
+<path d="M322 312 A108 108 0 1 1 480 408 Q430 436 430 492" fill="none" stroke="#D6402B" stroke-width="78" stroke-linecap="round"/>
+<circle cx="430" cy="592" r="46" fill="#D6402B"/>
+</g>
+<path d="M600 510 H830 A80 80 0 0 1 910 590 V760 A80 80 0 0 1 846 838 V930 L742 840 H600 A80 80 0 0 1 520 760 V590 A80 80 0 0 1 600 510 Z" fill="#FFC83D" stroke="#D6402B" stroke-width="44" stroke-linejoin="round" paint-order="stroke"/>
+<path d="M622 680 L692 748 L812 612" fill="none" stroke="#5A160D" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
