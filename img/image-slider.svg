@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Image Slider: main #E3007B, accent #4A0A3C, light #FFC9E3 -->
+<defs><clipPath id="c"><rect x="190" y="200" width="620" height="490" rx="60"/></clipPath></defs>
+<rect width="1000" height="1000" fill="#E3007B"/>
+<rect x="-120" y="265" width="250" height="360" rx="44" fill="#FFC9E3"/>
+<rect x="870" y="265" width="250" height="360" rx="44" fill="#FFC9E3"/>
+<rect x="190" y="200" width="620" height="490" rx="60" fill="#fff"/>
+<g clip-path="url(#c)"><path d="M150 640 L345 395 Q372 362 399 395 L530 560 L600 485 Q625 460 650 485 L850 680 V720 H150Z" fill="#4A0A3C"/></g>
+<circle cx="640" cy="342" r="58" fill="#E3007B"/>
+<circle cx="365" cy="805" r="32" fill="#FFC9E3"/><rect x="430" y="773" width="140" height="64" rx="32" fill="#fff"/><circle cx="635" cy="805" r="32" fill="#FFC9E3"/>
+</svg>
