@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Course Builder, концепция «Учебник-видео». Цвета: фон #C9F24A, основной #14203C, белый -->
+<rect width="1000" height="1000" fill="#C9F24A"/>
+<path d="M320 120H740A60 60 0 0 1 800 180V850A30 30 0 0 1 770 880H320A120 120 0 0 1 200 760V240A120 120 0 0 1 320 120Z" fill="#14203C"/>
+<path d="M330 705H800V805H330A50 50 0 0 1 330 705Z" fill="#FFFFFF"/>
+<path d="M415.2 270L664.6 415L415.2 560Z" fill="#C9F24A" stroke="#C9F24A" stroke-width="40" stroke-linejoin="round"/>
+</svg>
