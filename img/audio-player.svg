@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Audio Player: main #5B3DF5, accent #FFB020, shade #1F0D73 -->
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6E4FFF"/><stop offset="1" stop-color="#4A2BE0"/></linearGradient>
+<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2C15A0"/><stop offset="1" stop-color="#1F0D73"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#D9D0FF"/></linearGradient></defs>
+<rect width="1000" height="1000" fill="url(#bg)"/>
+<g transform="translate(0 28)">
+<path d="M200 590V490a300 300 0 0 1 600 0V590" fill="none" stroke="#2C15A0" stroke-width="92" transform="translate(0 4)"/>
+<path d="M200 590V460a300 300 0 0 1 600 0V590" fill="none" stroke="url(#w)" stroke-width="92"/>
+<rect x="210" y="516" width="110" height="288" rx="46" fill="url(#v)"/><rect x="680" y="516" width="110" height="288" rx="46" fill="url(#v)"/>
+<rect x="110" y="490" width="170" height="340" rx="80" fill="url(#w)"/><rect x="720" y="490" width="170" height="340" rx="80" fill="url(#w)"/>
+<path d="M392 468.48 L611.52 590 L392 711.52Z" transform="translate(0 24)" fill="#1F0D73" stroke="#1F0D73" stroke-width="56" stroke-linejoin="round"/>
+<path d="M392 468.48 L611.52 590 L392 711.52Z" fill="#FFB020" stroke="#FFB020" stroke-width="56" stroke-linejoin="round"/>
+</g>
+</svg>
