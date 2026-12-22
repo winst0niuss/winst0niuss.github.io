@@ -1,22 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
-<!-- Концепция 2: пейзаж, слева серый, справа цветной. Основной #0E2A47 (тёмно-синий), акцент #FFC93C. -->
-<rect width="1000" height="1000" fill="#0E2A47"/>
-<clipPath id="c"><rect x="130" y="190" width="740" height="620" rx="80"/></clipPath>
-<clipPath id="l"><rect x="0" y="0" width="500" height="1000"/></clipPath>
-<clipPath id="r"><rect x="500" y="0" width="500" height="1000"/></clipPath>
-<g clip-path="url(#c)">
-<rect x="130" y="190" width="370" height="620" fill="#DDE3EA"/>
-<rect x="500" y="190" width="370" height="620" fill="#7FD1FF"/>
+<!-- Пейзаж: слева серый «до», справа цветной «после»; кадр во весь квадрат, ручка-разделитель со стрелками. Основной #0E2A47, акцент #FFC93C -->
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E9BFF"/><stop offset="1" stop-color="#8BE0FF"/></linearGradient>
+<linearGradient id="grey" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A95A3"/><stop offset="1" stop-color="#C5CDD6"/></linearGradient>
+<linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3BD07C"/><stop offset="1" stop-color="#12935A"/></linearGradient>
+<clipPath id="l"><rect width="500" height="1000"/></clipPath>
+<clipPath id="r"><rect x="500" width="500" height="1000"/></clipPath>
+</defs>
 <g clip-path="url(#l)">
-<circle cx="330" cy="370" r="70" fill="#9AA5B1"/>
-<path d="M60 810L330 450L500 700V810Z" fill="#6B7684"/>
+<rect width="1000" height="1000" fill="url(#grey)"/>
+<path d="M-60 1000L300 400L700 1000Z" fill="#5B6675"/>
+<path d="M300 400L213 545L268 520L305 565L345 520L397 545Z" fill="#E6EAEE"/>
+<path d="M0 860Q250 760 500 830V1000H0Z" fill="#434D5A"/>
 </g>
 <g clip-path="url(#r)">
-<circle cx="700" cy="370" r="70" fill="#FFC93C"/>
-<path d="M500 700L640 520L760 650L900 810H500Z" fill="#2FB36B"/>
+<rect width="1000" height="1000" fill="url(#sky)"/>
+<circle cx="745" cy="270" r="112" fill="#FFC93C"/>
+<path d="M380 1000L740 460L1090 1000Z" fill="#1F6FB8"/>
+<path d="M740 460L650 595L702 575L742 620L782 575L830 598Z" fill="#fff"/>
+<path d="M500 830Q760 730 1000 850V1000H500Z" fill="url(#hill)"/>
 </g>
-</g>
-<rect x="482" y="190" width="36" height="620" fill="#fff"/>
-<circle cx="500" cy="500" r="80" fill="#fff"/>
-<circle cx="500" cy="500" r="30" fill="#0E2A47"/>
+<rect x="478" width="44" height="1000" fill="#fff"/>
+<circle cx="500" cy="600" r="138" fill="#0E2A47" opacity=".22"/>
+<circle cx="500" cy="590" r="132" fill="#fff"/>
+<path d="M462 530L402 590L462 650M538 530L598 590L538 650" fill="none" stroke="#0E2A47" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
