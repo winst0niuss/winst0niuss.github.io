@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Estimated Delivery Date Timer 3: Таймер вокруг посылки -->
+<!-- Фон #003E52, основной белый, акцент #FF8A2B -->
+<rect width="1000" height="1000" fill="#003E52"/>
+<rect x="410" y="75" width="180" height="76" rx="30" fill="#fff"/><rect x="462" y="130" width="76" height="80" fill="#fff"/>
+<circle cx="500" cy="545" r="335" fill="none" stroke="#1D6A80" stroke-width="72"/>
+<path d="M500 210A335 335 0 1 1 165 545" fill="none" stroke="#FF8A2B" stroke-width="72" stroke-linecap="round"/>
+<g transform="translate(500 545) scale(1.17) translate(-500 -545)"><g stroke-linejoin="round" stroke-width="14"><path d="M500 325L690 435L500 545L310 435Z" fill="#fff" stroke="#fff"/>
+<path d="M310 459L488 562V765L310 662Z" fill="#CFE3E9" stroke="#CFE3E9"/>
+<path d="M690 459L512 562V765L690 662Z" fill="#8DB9C6" stroke="#8DB9C6"/></g>
+<path d="M372 400L436 363L628 474V560L564 597V511Z" fill="#FF8A2B"/></g>
+</svg>
