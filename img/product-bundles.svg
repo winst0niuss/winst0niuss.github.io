@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Product Bundles 1: открытая коробка с тремя товарами. Фон #3A0B3F, основной #FF9F5A, акцент #C8F04B -->
+<rect width="1000" height="1000" fill="#3A0B3F"/>
+<path d="M300 120 H380 Q396 120 396 136 V290 Q470 330 470 420 V640 H210 V420 Q210 330 284 290 V136 Q284 120 300 120Z" fill="#fff"/>
+<rect x="210" y="420" width="260" height="90" fill="#C8F04B"/>
+<rect x="505" y="230" width="150" height="400" rx="26" fill="#C8F04B"/>
+<circle cx="735" cy="470" r="112" fill="#FF5C9A" stroke="#3A0B3F" stroke-width="36" paint-order="stroke"/>
+<path d="M212 575 L95 445 M788 575 L905 445" stroke="#E07A34" stroke-width="78" stroke-linecap="round"/>
+<path d="M175 545 H825 V830 Q825 880 775 880 H225 Q175 880 175 830Z" fill="#FF9F5A"/>
+<rect x="385" y="655" width="230" height="76" rx="38" fill="#3A0B3F"/>
+</svg>
