@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<!-- T-shirt with an add-on: espresso #43210F + white; accent pink #FF8FB3 -->
+<rect width="1000" height="1000" fill="#43210F"/>
+<g transform="translate(13 -25)"><path d="M355 190C390 275 580 275 615 190L725 228Q752 238 770 262L880 420L748 520L700 462V770Q700 810 660 810H310Q270 810 270 770V462L222 520L90 420L200 262Q218 238 245 228Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="28" stroke-linejoin="round"/>
+<circle cx="712" cy="700" r="186" fill="#FF8FB3" stroke="#43210F" stroke-width="38"/>
+<path d="M630 700H794M712 618V782" stroke="#43210F" stroke-width="50" stroke-linecap="round"/></g>
+</svg>
