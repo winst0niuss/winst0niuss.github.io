@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Podcast Player, A: microphone with Play. Main #5B3DF5, accent #FFB454 -->
+<rect width="1000" height="1000" fill="#1A0D4D"/>
+<path d="M212 420v32a288 288 0 0 0 576 0v-32M500 740v130M350 878h300" fill="none" stroke="#FFB454" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="318" y="92" width="364" height="548" rx="182" fill="#FFF"/>
+<path d="M434 276L586 366L434 456Z" fill="#5B3DF5" stroke="#5B3DF5" stroke-width="44" stroke-linejoin="round"/>
+</svg>
