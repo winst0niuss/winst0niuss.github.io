@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Job Board, E: person whose body is a briefcase. Main #E04E00, white figure, accent #FFC84A -->
+<rect width="1000" height="1000" fill="#E04E00"/>
+<circle cx="500" cy="218" r="128" fill="#FFF"/>
+<path d="M368 520v-56a64 64 0 0 1 64-64h136a64 64 0 0 1 64 64v56" fill="none" stroke="#FFF" stroke-width="60"/>
+<path d="M130 650a150 150 0 0 1 150-150h440a150 150 0 0 1 150 150v172a68 68 0 0 1-68 68h-604a68 68 0 0 1-68-68z" fill="#FFF"/>
+<path d="M110 690h780" stroke="#E04E00" stroke-width="48"/>
+<rect x="414" y="612" width="172" height="156" rx="44" fill="#FFC84A" stroke="#E04E00" stroke-width="36"/>
+</svg>
