@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Upsell Popup, A: product card pops up out of the cart. Main #FF9CCB, dark #2B0B3F, accent #FFE245 -->
+<rect width="1000" height="1000" fill="#FF9CCB"/>
+<rect x="352" y="112" width="430" height="460" rx="84" fill="#FFE245" stroke="#2B0B3F" stroke-width="44"/>
+<path d="M567 204v204M465 306h204" stroke="#2B0B3F" stroke-width="68" stroke-linecap="round"/>
+<path d="M104 296h62a44 44 0 0 1 43 34l50 200" fill="none" stroke="#2B0B3F" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M214 480h648a44 44 0 0 1 43 54l-46 190a60 60 0 0 1-58 46H332a60 60 0 0 1-58-46z" fill="#2B0B3F"/>
+<circle cx="400" cy="856" r="58" fill="#2B0B3F"/><circle cx="742" cy="856" r="58" fill="#2B0B3F"/>
+</svg>
