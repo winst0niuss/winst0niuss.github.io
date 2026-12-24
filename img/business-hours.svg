@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000"><!-- фон #FFB98A, табличка #0B4A3B, акцент #E8431F --><rect width="1000" height="1000" fill="#FFB98A"/><path d="M250 420L500 165L750 420" fill="none" stroke="#0B4A3B" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="500" cy="160" r="54" fill="#0B4A3B"/>
+<rect x="105" y="370" width="790" height="520" rx="100" fill="#0B4A3B"/>
+<circle cx="500" cy="630" r="212" fill="#FFF6E9"/>
+<path d="M619.5 561.0L500 630" fill="none" stroke="#E8431F" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M409.9 578.0L500 630" fill="none" stroke="#0B4A3B" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" /></svg>
