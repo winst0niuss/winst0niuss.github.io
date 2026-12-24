@@ -1,0 +1,17 @@
+<!-- QR-код, нижняя половина которого — кнопка оплаты. Фон #3B1060, знак #FFFFFF, акцент #FF8A2B -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<rect width="1000" height="1000" fill="#3B1060"/>
+<rect x="100" y="120" width="362" height="362" rx="86.88" fill="#fff"/>
+<rect x="161.54000000000002" y="181.54000000000002" width="238.92000000000002" height="238.92000000000002" rx="47.06" fill="#3B1060"/>
+<rect x="215.84" y="235.84" width="130.32" height="130.32" rx="28.96" fill="#fff"/>
+<rect x="538" y="120" width="108" height="108" rx="22" fill="#fff"/>
+<rect x="792" y="120" width="108" height="108" rx="22" fill="#fff"/>
+<rect x="665" y="247" width="108" height="108" rx="22" fill="#fff"/>
+<rect x="538" y="374" width="108" height="108" rx="22" fill="#fff"/>
+<rect x="665" y="374" width="108" height="108" rx="22" fill="#fff"/>
+<rect x="100" y="550" width="800" height="330" rx="165" fill="#FF8A2B"/>
+<circle cx="270" cy="715" r="112" fill="#3B1060"/>
+<circle cx="270" cy="715" r="76.16000000000001" fill="none" stroke="#FF8A2B" stroke-width="14.56"/>
+<rect x="258.8" y="676.92" width="22.400000000000002" height="76.16000000000001" rx="11.200000000000001" fill="#FF8A2B"/>
+<rect x="440" y="674" width="330" height="82" rx="41" fill="#3B1060"/>
+</svg>
