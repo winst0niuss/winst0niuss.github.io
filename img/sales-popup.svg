@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Sales Popup, 1: notification card, bag + check. Main #C6B4FF, dark #1D1038, accent #C4FF5E -->
+<rect width="1000" height="1000" fill="#C6B4FF"/>
+<rect x="80" y="212" width="840" height="576" rx="150" fill="#1D1038"/>
+<path d="M268 434v-36a66 66 0 0 1 132 0v36" fill="none" stroke="#fff" stroke-width="38"/>
+<path d="M232 414H436Q466 414 468 444L486 670Q488 700 458 700H210Q180 700 182 670L200 444Q202 414 232 414z" fill="#fff"/>
+<path d="M249 413h38v62a19 19 0 0 1 -38 0z" fill="#1D1038"/>
+<path d="M381 413h38v62a19 19 0 0 1 -38 0z" fill="#1D1038"/>
+<path d="M578 520l78 78 150-180" fill="none" stroke="#C4FF5E" stroke-width="84" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
