@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<!-- Дом-календарь: стены дома — дни, занятый период с половинками заезда и выезда. Фон #FFECC9, дом #35257A, свободно #FFFFFF, занято #FF6A48 -->
+<rect width="1000" height="1000" fill="#FFECC9"/>
+<rect x="668" y="150" width="112" height="250" rx="30" fill="#35257A"/>
+<path d="M500 158L868 462H790V812Q790 832 770 832H230Q210 832 210 812V462H132Z" fill="#35257A" stroke="#35257A" stroke-width="76" stroke-linejoin="round"/>
+<rect x="222" y="434" width="172" height="172" rx="34" fill="#FFFFFF"/>
+<clipPath id="d1"><rect x="414" y="434" width="172" height="172" rx="34"/></clipPath><g clip-path="url(#d1)"><rect x="414" y="434" width="172" height="172" fill="#FFFFFF"/><path d="M586 434V606H414Z" fill="#FF6A48"/></g>
+<rect x="606" y="434" width="172" height="172" rx="34" fill="#FF6A48"/>
+<rect x="222" y="626" width="172" height="172" rx="34" fill="#FF6A48"/>
+<clipPath id="d2"><rect x="414" y="626" width="172" height="172" rx="34"/></clipPath><g clip-path="url(#d2)"><rect x="414" y="626" width="172" height="172" fill="#FFFFFF"/><path d="M414 626H586L414 798Z" fill="#FF6A48"/></g>
+<rect x="606" y="626" width="172" height="172" rx="34" fill="#FFFFFF"/>
+</svg>
