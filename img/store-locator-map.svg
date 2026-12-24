@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Store Locator, B: folded map with a pin -->
+<rect width="1000" height="1000" fill="#00A06A"/>
+<path d="M90 470l270-90 280 90 270-90v440l-270 90-280-90-270 90z" fill="#fff"/><path d="M360 340v520M640 440v510" stroke="#00A06A" stroke-width="30"/><path d="M500 90c-116 0-206 90-206 202 0 134 140 236 206 316 66-80 206-182 206-316C706 180 616 90 500 90z" fill="#FFD23F" stroke="#00A06A" stroke-width="36"/><circle cx="500" cy="292" r="76" fill="#00573A"/>
+</svg>
