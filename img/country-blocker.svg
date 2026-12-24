@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- Country Blocker, 1: globe behind a lowered road barrier. Main #0B3A6B, accent #FFD24D -->
+<rect width="1000" height="1000" fill="#0B3A6B"/>
+<circle cx="550" cy="460" r="360" fill="#fff"/>
+<g fill="none" stroke="#0B3A6B" stroke-width="32"><ellipse cx="550" cy="460" rx="180" ry="376"/><path d="M550 96v728M190 294h720M190 626h720"/></g>
+<path d="M80 480h880v220H80z" fill="#0B3A6B"/>
+<rect x="110" y="516" width="830" height="148" rx="74" fill="#FFD24D"/>
+<path d="M384 516h84l-80 148h-84zM564 516h84l-80 148h-84zM744 516h84l-80 148h-84z" fill="#0B3A6B"/>
+<path d="M122 940V452a52 52 0 0 1 52-52h52a52 52 0 0 1 52 52v488z" fill="#FFD24D" stroke="#0B3A6B" stroke-width="36"/><circle cx="200" cy="590" r="40" fill="#0B3A6B"/>
+<path d="M106 890h188" stroke="#FFD24D" stroke-width="72" stroke-linecap="round"/>
+</svg>
