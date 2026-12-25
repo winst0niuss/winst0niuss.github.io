@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#5B2BE0"/>
+  <!-- Лента вертикальных видео: соседние карточки уходят за край, средняя — с кнопкой пуска и подписью -->
+  <rect x="-90" y="270" width="290" height="460" rx="56" fill="#9A7BFF"/>
+  <rect x="800" y="270" width="290" height="460" rx="56" fill="#9A7BFF"/>
+  <rect x="270" y="140" width="460" height="720" rx="76" fill="#fff"/>
+  <path d="M424 332 a24 24 0 0 1 37 -20 L632 425 a24 24 0 0 1 0 40 L461 578 a24 24 0 0 1 -37 -20 Z" fill="#FF4D6D"/>
+  <rect x="340" y="680" width="320" height="44" rx="22" fill="#5B2BE0"/>
+  <rect x="340" y="752" width="200" height="44" rx="22" fill="#C9BBFF"/>
+</svg>
