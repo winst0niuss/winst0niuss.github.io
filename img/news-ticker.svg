@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#1D2B6B"/>
+  <!-- Бегущие строки выше и ниже: фон для главной -->
+  <g fill="#4C63D2">
+    <rect x="-60" y="170" width="430" height="92" rx="46"/><rect x="440" y="170" width="250" height="92" rx="46"/><rect x="760" y="170" width="320" height="92" rx="46"/>
+    <rect x="-60" y="738" width="230" height="92" rx="46"/><rect x="240" y="738" width="380" height="92" rx="46"/><rect x="690" y="738" width="390" height="92" rx="46"/>
+  </g>
+  <!-- Главная строка с красной меткой -->
+  <rect x="0" y="350" width="1000" height="300" fill="#fff"/>
+  <path d="M0 350H330L420 500L330 650H0Z" fill="#FF4B3E"/>
+  <path d="M90 415L175 500L90 585M205 415L290 500L205 585" fill="none" stroke="#fff" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="490" y="456" width="250" height="88" rx="44" fill="#1D2B6B"/>
+  <circle cx="815" cy="500" r="32" fill="#FFC531"/>
+  <rect x="890" y="456" width="200" height="88" rx="44" fill="#1D2B6B"/>
+</svg>
