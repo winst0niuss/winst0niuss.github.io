@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#1B5FC4"/>
+  <!-- Солнце за облаком -->
+  <path d="M822 420L888 420M757 263L804 216M600 198L600 132M443 263L396 216M378 420L312 420" stroke="#FFC933" stroke-width="54" stroke-linecap="round"/>
+  <circle cx="600" cy="420" r="168" fill="#FFC933"/>
+  <path d="M310 850a165 165 0 0 1-14-329 215 215 0 0 1 411-31 182 182 0 0 1 13 360Z" fill="#fff"/>
+</svg>
