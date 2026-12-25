@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#4B2BD6"/>
+  <!-- Круговая диаграмма с выдвинутой долей -->
+  <path d="M470 530 V180 A350 350 0 1 0 820 530 Z" fill="#fff"/>
+  <path d="M550 450 V140 A310 310 0 0 1 860 450 Z" fill="#FFC53D"/>
+</svg>
