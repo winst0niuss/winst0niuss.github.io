@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#1746A2"/>
+  <!-- Лента: карточка записи, под ней край следующей -->
+  <rect x="190" y="770" width="620" height="300" rx="70" fill="#8FB4FF"/>
+  <rect x="130" y="120" width="740" height="600" rx="84" fill="#fff"/>
+  <circle cx="258" cy="246" r="62" fill="#FFB020"/>
+  <rect x="352" y="200" width="300" height="38" rx="19" fill="#1746A2"/>
+  <rect x="352" y="262" width="180" height="32" rx="16" fill="#A9C2F5"/>
+  <!-- Фото записи: солнце и холмы -->
+  <clipPath id="p"><rect x="196" y="350" width="608" height="304" rx="44"/></clipPath>
+  <g clip-path="url(#p)">
+    <rect x="196" y="350" width="608" height="304" fill="#CFE0FF"/>
+    <circle cx="660" cy="440" r="46" fill="#FFB020"/>
+    <path d="M150 700L370 440L540 640L620 560L780 700Z" fill="#2F6BE6"/>
+  </g>
+  <!-- Метка нового -->
+  <circle cx="850" cy="150" r="104" fill="#1746A2"/><circle cx="850" cy="150" r="76" fill="#FF4F5E"/>
+</svg>
