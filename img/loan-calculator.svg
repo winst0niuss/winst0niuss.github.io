@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#0F6E5C"/>
+  <!-- Дом, в нём круговая диаграмма платежа -->
+  <path d="M500 150 L870 470 a34 34 0 0 1 -22 60 H790 V790 a60 60 0 0 1 -60 60 H270 a60 60 0 0 1 -60 -60 V530 H152 a34 34 0 0 1 -22 -60 Z" fill="#fff" stroke="#fff" stroke-width="30" stroke-linejoin="round"/>
+  <circle cx="500" cy="590" r="140" fill="none" stroke="#0F6E5C" stroke-width="84"/>
+  <path d="M500 450 A140 140 0 0 1 633 633" fill="none" stroke="#FFC53D" stroke-width="84"/>
+</svg>
