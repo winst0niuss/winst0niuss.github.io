@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- testimonial-slider / bubble-queue. Основной #4A0A24, акцент #FF6A4D. Скругление накладывает Wix. -->
+<rect width="1000" height="1000" fill="#4A0A24"/>
+<rect x="700" y="285" width="216" height="340" rx="58" fill="#8A2443" />
+<rect x="600" y="215" width="238" height="480" rx="72" fill="#4A0A24" />
+<rect x="600" y="215" width="212" height="480" rx="72" fill="#C4475A" />
+<rect x="500" y="150" width="242" height="610" rx="96" fill="#4A0A24" />
+<path d="M190 150H620A96 96 0 0 1 716 246V664A96 96 0 0 1 620 760H400L262 886A22 22 0 0 1 225 870V760H190A96 96 0 0 1 94 664V246A96 96 0 0 1 190 150Z" fill="#FFF6EE" />
+<g transform="translate(187 302) scale(1.08)"><path d="M0 178C0 84 58 20 160 0L182 52C122 72 94 100 90 136H142A38 38 0 0 1 180 174V232A38 38 0 0 1 142 270H38A38 38 0 0 1 0 232Z" fill="#FF6A4D" />
+<g transform="translate(222 0)"><path d="M0 178C0 84 58 20 160 0L182 52C122 72 94 100 90 136H142A38 38 0 0 1 180 174V232A38 38 0 0 1 142 270H38A38 38 0 0 1 0 232Z" fill="#FF6A4D" />
+</g></g>
+</svg>

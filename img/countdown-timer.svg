@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- countdown-timer / hourglass. Основной #D9480F, акцент #3A0F05. Скругление накладывает Wix. -->
+<rect width="1000" height="1000" fill="#D9480F"/>
+<path d="M262 200H738V282C738 398 648 452 570 500C648 548 738 602 738 718V800H262V718C262 602 352 548 430 500C352 452 262 398 262 282Z" fill="#FFF7EC" />
+<path d="M346 340H654C632 396 576 428 528 460Q500 480 472 460C424 428 368 396 346 340Z" fill="#3A0F05" />
+<rect x="485" y="440" width="30" height="220" rx="15" fill="#3A0F05" />
+<path d="M338 748C344 668 428 636 500 600C572 636 656 668 662 748Z" fill="#3A0F05" />
+<rect x="186" y="108" width="628" height="116" rx="58" fill="#3A0F05" />
+<rect x="186" y="776" width="628" height="116" rx="58" fill="#3A0F05" />
+</svg>

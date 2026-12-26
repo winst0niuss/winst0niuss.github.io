@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- insert-code / brackets-plus. Основной #14161B, акцент #B8F23A. Скругление накладывает Wix. -->
+<rect width="1000" height="1000" fill="#14161B"/>
+<path d="M326 222L112 500L326 778M674 222L888 500L674 778" fill="none" stroke="#F6F7F2" stroke-width="104" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M500 372V628M372 500H628" fill="none" stroke="#B8F23A" stroke-width="104" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

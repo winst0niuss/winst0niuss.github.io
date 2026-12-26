@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- chat-buttons / speed-dial. Основной #B0106E, акцент #FFC93C. Скругление накладывает Wix. -->
+<rect width="1000" height="1000" fill="#B0106E"/>
+<circle cx="620" cy="620" r="290" fill="#FFF5FA" />
+<g transform="translate(626 602) scale(0.65)"><path d="M-200 -170H200A90 90 0 0 1 290 -80V90A90 90 0 0 1 200 180H-40L-170 290A18 18 0 0 1 -200 276V180A90 90 0 0 1 -290 90V-80A90 90 0 0 1 -200 -170Z" fill="#B0106E" />
+</g><circle cx="530" cy="606" r="29" fill="#FFF5FA" />
+<circle cx="626" cy="606" r="29" fill="#FFF5FA" />
+<circle cx="722" cy="606" r="29" fill="#FFF5FA" />
+<circle cx="192" cy="505" r="126" fill="#FFC93C" />
+<g transform="translate(192 505) scale(1.2)"><rect x="-60" y="-44" width="120" height="88" rx="20" fill="#B0106E" />
+<path d="M-40 -20L0 12L40 -20" fill="none" stroke="#FFC93C" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+</g><circle cx="505" cy="192" r="126" fill="#FFC93C" />
+<g transform="translate(505 192) scale(1.12)"><rect x="-36" y="-60" width="72" height="120" rx="18" fill="#B0106E" />
+</g><circle cx="505" cy="233" r="10" fill="#FFC93C" />
+</svg>

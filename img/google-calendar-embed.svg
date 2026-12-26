@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- google-calendar-embed / desk-calendar. Основной #0F3B2A, акцент #FF9F45. Скругление накладывает Wix. -->
+<rect width="1000" height="1000" fill="#0F3B2A"/>
+<path d="M776 262L905 775A32 32 0 0 1 874 814H690Z" fill="#2F7355" stroke="#2F7355" stroke-width="20" stroke-linejoin="round"/>
+<g transform="skewX(-8)"><rect x="238" y="176" width="594" height="650" rx="76" fill="#FBF7EA" />
+<path d="M314 176H756A76 76 0 0 1 832 252V352H238V252A76 76 0 0 1 314 176Z" fill="#FF9F45" />
+<rect x="300" y="424" width="130" height="130" rx="36" fill="#0F3B2A" />
+<rect x="470" y="424" width="130" height="130" rx="36" fill="#0F3B2A" />
+<rect x="640" y="424" width="130" height="130" rx="36" fill="#0F3B2A" />
+<rect x="300" y="600" width="130" height="130" rx="36" fill="#0F3B2A" />
+<rect x="470" y="600" width="130" height="130" rx="36" fill="#FF9F45" />
+<rect x="640" y="600" width="130" height="130" rx="36" fill="#0F3B2A" />
+</g>
+</svg>

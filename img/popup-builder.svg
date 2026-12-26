@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+<!-- popup-builder / coupon-popup. Основной #1536D6, акцент #FF5B45. Скругление накладывает Wix. -->
+<rect width="1000" height="1000" fill="#1536D6"/>
+<path d="M236 140H724A86 86 0 0 1 810 226V452A62 62 0 0 0 810 576V794A86 86 0 0 1 724 880H236A86 86 0 0 1 150 794V576A62 62 0 0 0 150 452V226A86 86 0 0 1 236 140Z" fill="#FFFFFF" />
+<g transform="translate(480 320) scale(1.2)"><circle cx="-62" cy="-58" r="36" fill="none" stroke="#FF5B45" stroke-width="30"/>
+<circle cx="62" cy="58" r="36" fill="none" stroke="#FF5B45" stroke-width="30"/>
+<path d="M70 -100L-70 100" fill="none" stroke="#FF5B45" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" />
+</g><path d="M270 514H690" fill="none" stroke="#8FA3FF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="34 43.2"/>
+<rect x="246" y="586" width="468" height="88" rx="28" fill="#C9D3FF" />
+<rect x="246" y="706" width="468" height="100" rx="32" fill="#FF5B45" />
+<circle cx="800" cy="178" r="136" fill="#1536D6" />
+<circle cx="800" cy="178" r="108" fill="#0D2394" />
+<path d="M762 140L838 216M838 140L762 216" fill="none" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
